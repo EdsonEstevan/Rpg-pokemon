@@ -1,0 +1,6493 @@
+[
+  {
+    "speciesId": 1,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "tackle"
+      },
+      {
+        "level": 4,
+        "moveId": "growl"
+      },
+      {
+        "level": 7,
+        "moveId": "leech-seed"
+      },
+      {
+        "level": 10,
+        "moveId": "vine-whip"
+      },
+      {
+        "level": 15,
+        "moveId": "poison-powder"
+      },
+      {
+        "level": 15,
+        "moveId": "sleep-powder"
+      },
+      {
+        "level": 20,
+        "moveId": "razor-leaf"
+      },
+      {
+        "level": 25,
+        "moveId": "sweet-scent"
+      },
+      {
+        "level": 32,
+        "moveId": "growth"
+      },
+      {
+        "level": 39,
+        "moveId": "synthesis"
+      },
+      {
+        "level": 46,
+        "moveId": "solar-beam"
+      }
+    ]
+  },
+  {
+    "speciesId": 2,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "tackle"
+      },
+      {
+        "level": 1,
+        "moveId": "growl"
+      },
+      {
+        "level": 1,
+        "moveId": "leech-seed"
+      },
+      {
+        "level": 10,
+        "moveId": "vine-whip"
+      },
+      {
+        "level": 15,
+        "moveId": "poison-powder"
+      },
+      {
+        "level": 15,
+        "moveId": "sleep-powder"
+      },
+      {
+        "level": 22,
+        "moveId": "razor-leaf"
+      },
+      {
+        "level": 29,
+        "moveId": "sweet-scent"
+      },
+      {
+        "level": 38,
+        "moveId": "growth"
+      },
+      {
+        "level": 47,
+        "moveId": "synthesis"
+      },
+      {
+        "level": 56,
+        "moveId": "solar-beam"
+      }
+    ]
+  },
+  {
+    "speciesId": 3,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "vine-whip"
+      },
+      {
+        "level": 1,
+        "moveId": "tackle"
+      },
+      {
+        "level": 1,
+        "moveId": "growl"
+      },
+      {
+        "level": 1,
+        "moveId": "leech-seed"
+      },
+      {
+        "level": 15,
+        "moveId": "poison-powder"
+      },
+      {
+        "level": 15,
+        "moveId": "sleep-powder"
+      },
+      {
+        "level": 22,
+        "moveId": "razor-leaf"
+      },
+      {
+        "level": 29,
+        "moveId": "sweet-scent"
+      },
+      {
+        "level": 41,
+        "moveId": "growth"
+      },
+      {
+        "level": 53,
+        "moveId": "synthesis"
+      },
+      {
+        "level": 65,
+        "moveId": "solar-beam"
+      }
+    ]
+  },
+  {
+    "speciesId": 4,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "scratch"
+      },
+      {
+        "level": 1,
+        "moveId": "growl"
+      },
+      {
+        "level": 7,
+        "moveId": "ember"
+      },
+      {
+        "level": 13,
+        "moveId": "metal-claw"
+      },
+      {
+        "level": 19,
+        "moveId": "smokescreen"
+      },
+      {
+        "level": 25,
+        "moveId": "scary-face"
+      },
+      {
+        "level": 31,
+        "moveId": "flamethrower"
+      },
+      {
+        "level": 37,
+        "moveId": "slash"
+      },
+      {
+        "level": 43,
+        "moveId": "dragon-rage"
+      },
+      {
+        "level": 49,
+        "moveId": "fire-spin"
+      }
+    ]
+  },
+  {
+    "speciesId": 5,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "scratch"
+      },
+      {
+        "level": 1,
+        "moveId": "growl"
+      },
+      {
+        "level": 1,
+        "moveId": "ember"
+      },
+      {
+        "level": 13,
+        "moveId": "metal-claw"
+      },
+      {
+        "level": 20,
+        "moveId": "smokescreen"
+      },
+      {
+        "level": 27,
+        "moveId": "scary-face"
+      },
+      {
+        "level": 34,
+        "moveId": "flamethrower"
+      },
+      {
+        "level": 41,
+        "moveId": "slash"
+      },
+      {
+        "level": 48,
+        "moveId": "dragon-rage"
+      },
+      {
+        "level": 55,
+        "moveId": "fire-spin"
+      }
+    ]
+  },
+  {
+    "speciesId": 6,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "scratch"
+      },
+      {
+        "level": 1,
+        "moveId": "growl"
+      },
+      {
+        "level": 1,
+        "moveId": "ember"
+      },
+      {
+        "level": 1,
+        "moveId": "metal-claw"
+      },
+      {
+        "level": 1,
+        "moveId": "heat-wave"
+      },
+      {
+        "level": 20,
+        "moveId": "smokescreen"
+      },
+      {
+        "level": 27,
+        "moveId": "scary-face"
+      },
+      {
+        "level": 34,
+        "moveId": "flamethrower"
+      },
+      {
+        "level": 36,
+        "moveId": "wing-attack"
+      },
+      {
+        "level": 44,
+        "moveId": "slash"
+      },
+      {
+        "level": 54,
+        "moveId": "dragon-rage"
+      },
+      {
+        "level": 64,
+        "moveId": "fire-spin"
+      }
+    ]
+  },
+  {
+    "speciesId": 7,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "tackle"
+      },
+      {
+        "level": 1,
+        "moveId": "follow-me"
+      },
+      {
+        "level": 4,
+        "moveId": "tail-whip"
+      },
+      {
+        "level": 7,
+        "moveId": "bubble"
+      },
+      {
+        "level": 10,
+        "moveId": "withdraw"
+      },
+      {
+        "level": 13,
+        "moveId": "water-gun"
+      },
+      {
+        "level": 18,
+        "moveId": "bite"
+      },
+      {
+        "level": 23,
+        "moveId": "rapid-spin"
+      },
+      {
+        "level": 28,
+        "moveId": "protect"
+      },
+      {
+        "level": 33,
+        "moveId": "rain-dance"
+      },
+      {
+        "level": 40,
+        "moveId": "skull-bash"
+      },
+      {
+        "level": 47,
+        "moveId": "hydro-pump"
+      }
+    ]
+  },
+  {
+    "speciesId": 8,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "tackle"
+      },
+      {
+        "level": 1,
+        "moveId": "tail-whip"
+      },
+      {
+        "level": 1,
+        "moveId": "bubble"
+      },
+      {
+        "level": 10,
+        "moveId": "withdraw"
+      },
+      {
+        "level": 13,
+        "moveId": "water-gun"
+      },
+      {
+        "level": 19,
+        "moveId": "bite"
+      },
+      {
+        "level": 25,
+        "moveId": "rapid-spin"
+      },
+      {
+        "level": 31,
+        "moveId": "protect"
+      },
+      {
+        "level": 37,
+        "moveId": "rain-dance"
+      },
+      {
+        "level": 45,
+        "moveId": "skull-bash"
+      },
+      {
+        "level": 53,
+        "moveId": "hydro-pump"
+      }
+    ]
+  },
+  {
+    "speciesId": 9,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "tackle"
+      },
+      {
+        "level": 1,
+        "moveId": "tail-whip"
+      },
+      {
+        "level": 1,
+        "moveId": "withdraw"
+      },
+      {
+        "level": 1,
+        "moveId": "bubble"
+      },
+      {
+        "level": 13,
+        "moveId": "water-gun"
+      },
+      {
+        "level": 19,
+        "moveId": "bite"
+      },
+      {
+        "level": 25,
+        "moveId": "rapid-spin"
+      },
+      {
+        "level": 31,
+        "moveId": "protect"
+      },
+      {
+        "level": 42,
+        "moveId": "rain-dance"
+      },
+      {
+        "level": 55,
+        "moveId": "skull-bash"
+      },
+      {
+        "level": 68,
+        "moveId": "hydro-pump"
+      }
+    ]
+  },
+  {
+    "speciesId": 10,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "tackle"
+      },
+      {
+        "level": 1,
+        "moveId": "string-shot"
+      }
+    ]
+  },
+  {
+    "speciesId": 11,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "harden"
+      }
+    ]
+  },
+  {
+    "speciesId": 12,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "confusion"
+      },
+      {
+        "level": 13,
+        "moveId": "poison-powder"
+      },
+      {
+        "level": 14,
+        "moveId": "stun-spore"
+      },
+      {
+        "level": 15,
+        "moveId": "sleep-powder"
+      },
+      {
+        "level": 18,
+        "moveId": "supersonic"
+      },
+      {
+        "level": 23,
+        "moveId": "whirlwind"
+      },
+      {
+        "level": 28,
+        "moveId": "gust"
+      },
+      {
+        "level": 34,
+        "moveId": "psybeam"
+      },
+      {
+        "level": 40,
+        "moveId": "safeguard"
+      },
+      {
+        "level": 47,
+        "moveId": "silver-wind"
+      }
+    ]
+  },
+  {
+    "speciesId": 13,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "poison-sting"
+      },
+      {
+        "level": 1,
+        "moveId": "string-shot"
+      }
+    ]
+  },
+  {
+    "speciesId": 14,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "harden"
+      }
+    ]
+  },
+  {
+    "speciesId": 15,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "fury-attack"
+      },
+      {
+        "level": 15,
+        "moveId": "focus-energy"
+      },
+      {
+        "level": 20,
+        "moveId": "twineedle"
+      },
+      {
+        "level": 25,
+        "moveId": "rage"
+      },
+      {
+        "level": 30,
+        "moveId": "pursuit"
+      },
+      {
+        "level": 35,
+        "moveId": "pin-missile"
+      },
+      {
+        "level": 40,
+        "moveId": "agility"
+      },
+      {
+        "level": 45,
+        "moveId": "endeavor"
+      }
+    ]
+  },
+  {
+    "speciesId": 16,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "tackle"
+      },
+      {
+        "level": 5,
+        "moveId": "sand-attack"
+      },
+      {
+        "level": 9,
+        "moveId": "gust"
+      },
+      {
+        "level": 13,
+        "moveId": "quick-attack"
+      },
+      {
+        "level": 19,
+        "moveId": "whirlwind"
+      },
+      {
+        "level": 25,
+        "moveId": "wing-attack"
+      },
+      {
+        "level": 31,
+        "moveId": "feather-dance"
+      },
+      {
+        "level": 39,
+        "moveId": "agility"
+      },
+      {
+        "level": 47,
+        "moveId": "mirror-move"
+      }
+    ]
+  },
+  {
+    "speciesId": 17,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "gust"
+      },
+      {
+        "level": 1,
+        "moveId": "sand-attack"
+      },
+      {
+        "level": 1,
+        "moveId": "tackle"
+      },
+      {
+        "level": 13,
+        "moveId": "quick-attack"
+      },
+      {
+        "level": 20,
+        "moveId": "whirlwind"
+      },
+      {
+        "level": 27,
+        "moveId": "wing-attack"
+      },
+      {
+        "level": 34,
+        "moveId": "feather-dance"
+      },
+      {
+        "level": 43,
+        "moveId": "agility"
+      },
+      {
+        "level": 52,
+        "moveId": "mirror-move"
+      }
+    ]
+  },
+  {
+    "speciesId": 18,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "gust"
+      },
+      {
+        "level": 1,
+        "moveId": "sand-attack"
+      },
+      {
+        "level": 1,
+        "moveId": "tackle"
+      },
+      {
+        "level": 1,
+        "moveId": "quick-attack"
+      },
+      {
+        "level": 20,
+        "moveId": "whirlwind"
+      },
+      {
+        "level": 27,
+        "moveId": "wing-attack"
+      },
+      {
+        "level": 34,
+        "moveId": "feather-dance"
+      },
+      {
+        "level": 48,
+        "moveId": "agility"
+      },
+      {
+        "level": 62,
+        "moveId": "mirror-move"
+      }
+    ]
+  },
+  {
+    "speciesId": 19,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "tackle"
+      },
+      {
+        "level": 1,
+        "moveId": "tail-whip"
+      },
+      {
+        "level": 7,
+        "moveId": "quick-attack"
+      },
+      {
+        "level": 13,
+        "moveId": "hyper-fang"
+      },
+      {
+        "level": 20,
+        "moveId": "focus-energy"
+      },
+      {
+        "level": 27,
+        "moveId": "pursuit"
+      },
+      {
+        "level": 34,
+        "moveId": "super-fang"
+      },
+      {
+        "level": 41,
+        "moveId": "endeavor"
+      }
+    ]
+  },
+  {
+    "speciesId": 20,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "tackle"
+      },
+      {
+        "level": 1,
+        "moveId": "tail-whip"
+      },
+      {
+        "level": 1,
+        "moveId": "quick-attack"
+      },
+      {
+        "level": 13,
+        "moveId": "hyper-fang"
+      },
+      {
+        "level": 20,
+        "moveId": "scary-face"
+      },
+      {
+        "level": 30,
+        "moveId": "pursuit"
+      },
+      {
+        "level": 40,
+        "moveId": "super-fang"
+      },
+      {
+        "level": 50,
+        "moveId": "endeavor"
+      }
+    ]
+  },
+  {
+    "speciesId": 21,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "growl"
+      },
+      {
+        "level": 1,
+        "moveId": "peck"
+      },
+      {
+        "level": 7,
+        "moveId": "leer"
+      },
+      {
+        "level": 13,
+        "moveId": "fury-attack"
+      },
+      {
+        "level": 19,
+        "moveId": "pursuit"
+      },
+      {
+        "level": 25,
+        "moveId": "aerial-ace"
+      },
+      {
+        "level": 31,
+        "moveId": "mirror-move"
+      },
+      {
+        "level": 37,
+        "moveId": "drill-peck"
+      },
+      {
+        "level": 43,
+        "moveId": "agility"
+      }
+    ]
+  },
+  {
+    "speciesId": 22,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "fury-attack"
+      },
+      {
+        "level": 1,
+        "moveId": "leer"
+      },
+      {
+        "level": 1,
+        "moveId": "growl"
+      },
+      {
+        "level": 1,
+        "moveId": "peck"
+      },
+      {
+        "level": 26,
+        "moveId": "pursuit"
+      },
+      {
+        "level": 32,
+        "moveId": "mirror-move"
+      },
+      {
+        "level": 40,
+        "moveId": "drill-peck"
+      },
+      {
+        "level": 47,
+        "moveId": "agility"
+      }
+    ]
+  },
+  {
+    "speciesId": 23,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "wrap"
+      },
+      {
+        "level": 1,
+        "moveId": "leer"
+      },
+      {
+        "level": 8,
+        "moveId": "poison-sting"
+      },
+      {
+        "level": 13,
+        "moveId": "bite"
+      },
+      {
+        "level": 20,
+        "moveId": "glare"
+      },
+      {
+        "level": 25,
+        "moveId": "screech"
+      },
+      {
+        "level": 32,
+        "moveId": "acid"
+      },
+      {
+        "level": 37,
+        "moveId": "stockpile"
+      },
+      {
+        "level": 37,
+        "moveId": "spit-up"
+      },
+      {
+        "level": 37,
+        "moveId": "swallow"
+      },
+      {
+        "level": 44,
+        "moveId": "haze"
+      }
+    ]
+  },
+  {
+    "speciesId": 24,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "wrap"
+      },
+      {
+        "level": 1,
+        "moveId": "poison-sting"
+      },
+      {
+        "level": 1,
+        "moveId": "leer"
+      },
+      {
+        "level": 1,
+        "moveId": "bite"
+      },
+      {
+        "level": 20,
+        "moveId": "glare"
+      },
+      {
+        "level": 28,
+        "moveId": "screech"
+      },
+      {
+        "level": 38,
+        "moveId": "acid"
+      },
+      {
+        "level": 46,
+        "moveId": "stockpile"
+      },
+      {
+        "level": 46,
+        "moveId": "spit-up"
+      },
+      {
+        "level": 46,
+        "moveId": "swallow"
+      },
+      {
+        "level": 56,
+        "moveId": "haze"
+      }
+    ]
+  },
+  {
+    "speciesId": 25,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "growl"
+      },
+      {
+        "level": 1,
+        "moveId": "thunder-shock"
+      },
+      {
+        "level": 6,
+        "moveId": "tail-whip"
+      },
+      {
+        "level": 8,
+        "moveId": "thunder-wave"
+      },
+      {
+        "level": 11,
+        "moveId": "quick-attack"
+      },
+      {
+        "level": 15,
+        "moveId": "double-team"
+      },
+      {
+        "level": 20,
+        "moveId": "slam"
+      },
+      {
+        "level": 26,
+        "moveId": "thunderbolt"
+      },
+      {
+        "level": 33,
+        "moveId": "agility"
+      },
+      {
+        "level": 41,
+        "moveId": "thunder"
+      },
+      {
+        "level": 50,
+        "moveId": "light-screen"
+      }
+    ]
+  },
+  {
+    "speciesId": 26,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "tail-whip"
+      },
+      {
+        "level": 1,
+        "moveId": "thunder-shock"
+      },
+      {
+        "level": 1,
+        "moveId": "thunderbolt"
+      },
+      {
+        "level": 1,
+        "moveId": "quick-attack"
+      }
+    ]
+  },
+  {
+    "speciesId": 27,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "scratch"
+      },
+      {
+        "level": 6,
+        "moveId": "defense-curl"
+      },
+      {
+        "level": 11,
+        "moveId": "sand-attack"
+      },
+      {
+        "level": 17,
+        "moveId": "poison-sting"
+      },
+      {
+        "level": 23,
+        "moveId": "slash"
+      },
+      {
+        "level": 30,
+        "moveId": "swift"
+      },
+      {
+        "level": 37,
+        "moveId": "fury-swipes"
+      },
+      {
+        "level": 45,
+        "moveId": "sand-tomb"
+      },
+      {
+        "level": 53,
+        "moveId": "sandstorm"
+      }
+    ]
+  },
+  {
+    "speciesId": 28,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "scratch"
+      },
+      {
+        "level": 1,
+        "moveId": "sand-attack"
+      },
+      {
+        "level": 1,
+        "moveId": "defense-curl"
+      },
+      {
+        "level": 17,
+        "moveId": "poison-sting"
+      },
+      {
+        "level": 24,
+        "moveId": "slash"
+      },
+      {
+        "level": 33,
+        "moveId": "swift"
+      },
+      {
+        "level": 42,
+        "moveId": "fury-swipes"
+      },
+      {
+        "level": 52,
+        "moveId": "sand-tomb"
+      },
+      {
+        "level": 62,
+        "moveId": "sandstorm"
+      }
+    ]
+  },
+  {
+    "speciesId": 29,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "scratch"
+      },
+      {
+        "level": 1,
+        "moveId": "growl"
+      },
+      {
+        "level": 8,
+        "moveId": "tail-whip"
+      },
+      {
+        "level": 12,
+        "moveId": "double-kick"
+      },
+      {
+        "level": 17,
+        "moveId": "poison-sting"
+      },
+      {
+        "level": 20,
+        "moveId": "bite"
+      },
+      {
+        "level": 23,
+        "moveId": "helping-hand"
+      },
+      {
+        "level": 30,
+        "moveId": "fury-swipes"
+      },
+      {
+        "level": 38,
+        "moveId": "flatter"
+      },
+      {
+        "level": 47,
+        "moveId": "crunch"
+      }
+    ]
+  },
+  {
+    "speciesId": 30,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "scratch"
+      },
+      {
+        "level": 1,
+        "moveId": "growl"
+      },
+      {
+        "level": 8,
+        "moveId": "tail-whip"
+      },
+      {
+        "level": 12,
+        "moveId": "double-kick"
+      },
+      {
+        "level": 18,
+        "moveId": "poison-sting"
+      },
+      {
+        "level": 22,
+        "moveId": "bite"
+      },
+      {
+        "level": 26,
+        "moveId": "helping-hand"
+      },
+      {
+        "level": 34,
+        "moveId": "fury-swipes"
+      },
+      {
+        "level": 43,
+        "moveId": "flatter"
+      },
+      {
+        "level": 53,
+        "moveId": "crunch"
+      }
+    ]
+  },
+  {
+    "speciesId": 31,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "scratch"
+      },
+      {
+        "level": 1,
+        "moveId": "double-kick"
+      },
+      {
+        "level": 1,
+        "moveId": "tail-whip"
+      },
+      {
+        "level": 1,
+        "moveId": "poison-sting"
+      },
+      {
+        "level": 22,
+        "moveId": "body-slam"
+      },
+      {
+        "level": 43,
+        "moveId": "superpower"
+      }
+    ]
+  },
+  {
+    "speciesId": 32,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "leer"
+      },
+      {
+        "level": 1,
+        "moveId": "peck"
+      },
+      {
+        "level": 8,
+        "moveId": "focus-energy"
+      },
+      {
+        "level": 12,
+        "moveId": "double-kick"
+      },
+      {
+        "level": 17,
+        "moveId": "poison-sting"
+      },
+      {
+        "level": 20,
+        "moveId": "horn-attack"
+      },
+      {
+        "level": 23,
+        "moveId": "helping-hand"
+      },
+      {
+        "level": 30,
+        "moveId": "fury-attack"
+      },
+      {
+        "level": 38,
+        "moveId": "flatter"
+      },
+      {
+        "level": 47,
+        "moveId": "horn-drill"
+      }
+    ]
+  },
+  {
+    "speciesId": 33,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "leer"
+      },
+      {
+        "level": 1,
+        "moveId": "peck"
+      },
+      {
+        "level": 8,
+        "moveId": "focus-energy"
+      },
+      {
+        "level": 12,
+        "moveId": "double-kick"
+      },
+      {
+        "level": 18,
+        "moveId": "poison-sting"
+      },
+      {
+        "level": 22,
+        "moveId": "horn-attack"
+      },
+      {
+        "level": 26,
+        "moveId": "helping-hand"
+      },
+      {
+        "level": 34,
+        "moveId": "fury-attack"
+      },
+      {
+        "level": 43,
+        "moveId": "flatter"
+      },
+      {
+        "level": 53,
+        "moveId": "horn-drill"
+      }
+    ]
+  },
+  {
+    "speciesId": 34,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "double-kick"
+      },
+      {
+        "level": 1,
+        "moveId": "poison-sting"
+      },
+      {
+        "level": 1,
+        "moveId": "peck"
+      },
+      {
+        "level": 1,
+        "moveId": "focus-energy"
+      },
+      {
+        "level": 22,
+        "moveId": "thrash"
+      },
+      {
+        "level": 43,
+        "moveId": "megahorn"
+      }
+    ]
+  },
+  {
+    "speciesId": 35,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "pound"
+      },
+      {
+        "level": 1,
+        "moveId": "growl"
+      },
+      {
+        "level": 5,
+        "moveId": "encore"
+      },
+      {
+        "level": 9,
+        "moveId": "sing"
+      },
+      {
+        "level": 13,
+        "moveId": "double-slap"
+      },
+      {
+        "level": 17,
+        "moveId": "follow-me"
+      },
+      {
+        "level": 21,
+        "moveId": "minimize"
+      },
+      {
+        "level": 25,
+        "moveId": "defense-curl"
+      },
+      {
+        "level": 29,
+        "moveId": "metronome"
+      },
+      {
+        "level": 33,
+        "moveId": "cosmic-power"
+      },
+      {
+        "level": 37,
+        "moveId": "moonlight"
+      },
+      {
+        "level": 41,
+        "moveId": "light-screen"
+      },
+      {
+        "level": 45,
+        "moveId": "meteor-mash"
+      }
+    ]
+  },
+  {
+    "speciesId": 36,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "double-slap"
+      },
+      {
+        "level": 1,
+        "moveId": "sing"
+      },
+      {
+        "level": 1,
+        "moveId": "minimize"
+      },
+      {
+        "level": 1,
+        "moveId": "metronome"
+      }
+    ]
+  },
+  {
+    "speciesId": 37,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "ember"
+      },
+      {
+        "level": 5,
+        "moveId": "tail-whip"
+      },
+      {
+        "level": 9,
+        "moveId": "roar"
+      },
+      {
+        "level": 13,
+        "moveId": "quick-attack"
+      },
+      {
+        "level": 17,
+        "moveId": "will-o-wisp"
+      },
+      {
+        "level": 21,
+        "moveId": "confuse-ray"
+      },
+      {
+        "level": 25,
+        "moveId": "imprison"
+      },
+      {
+        "level": 29,
+        "moveId": "flamethrower"
+      },
+      {
+        "level": 33,
+        "moveId": "safeguard"
+      },
+      {
+        "level": 37,
+        "moveId": "grudge"
+      },
+      {
+        "level": 41,
+        "moveId": "fire-spin"
+      }
+    ]
+  },
+  {
+    "speciesId": 38,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "ember"
+      },
+      {
+        "level": 1,
+        "moveId": "quick-attack"
+      },
+      {
+        "level": 1,
+        "moveId": "confuse-ray"
+      },
+      {
+        "level": 1,
+        "moveId": "safeguard"
+      },
+      {
+        "level": 45,
+        "moveId": "fire-spin"
+      }
+    ]
+  },
+  {
+    "speciesId": 39,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "sing"
+      },
+      {
+        "level": 4,
+        "moveId": "defense-curl"
+      },
+      {
+        "level": 9,
+        "moveId": "pound"
+      },
+      {
+        "level": 14,
+        "moveId": "disable"
+      },
+      {
+        "level": 19,
+        "moveId": "rollout"
+      },
+      {
+        "level": 24,
+        "moveId": "double-slap"
+      },
+      {
+        "level": 29,
+        "moveId": "rest"
+      },
+      {
+        "level": 34,
+        "moveId": "body-slam"
+      },
+      {
+        "level": 39,
+        "moveId": "mimic"
+      },
+      {
+        "level": 44,
+        "moveId": "hyper-voice"
+      },
+      {
+        "level": 49,
+        "moveId": "double-edge"
+      }
+    ]
+  },
+  {
+    "speciesId": 40,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "double-slap"
+      },
+      {
+        "level": 1,
+        "moveId": "sing"
+      },
+      {
+        "level": 1,
+        "moveId": "disable"
+      },
+      {
+        "level": 1,
+        "moveId": "defense-curl"
+      }
+    ]
+  },
+  {
+    "speciesId": 41,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "leech-life"
+      },
+      {
+        "level": 6,
+        "moveId": "astonish"
+      },
+      {
+        "level": 11,
+        "moveId": "supersonic"
+      },
+      {
+        "level": 16,
+        "moveId": "bite"
+      },
+      {
+        "level": 21,
+        "moveId": "wing-attack"
+      },
+      {
+        "level": 26,
+        "moveId": "confuse-ray"
+      },
+      {
+        "level": 31,
+        "moveId": "air-cutter"
+      },
+      {
+        "level": 36,
+        "moveId": "mean-look"
+      },
+      {
+        "level": 41,
+        "moveId": "poison-fang"
+      },
+      {
+        "level": 46,
+        "moveId": "haze"
+      }
+    ]
+  },
+  {
+    "speciesId": 42,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "supersonic"
+      },
+      {
+        "level": 1,
+        "moveId": "screech"
+      },
+      {
+        "level": 1,
+        "moveId": "leech-life"
+      },
+      {
+        "level": 1,
+        "moveId": "astonish"
+      },
+      {
+        "level": 16,
+        "moveId": "bite"
+      },
+      {
+        "level": 21,
+        "moveId": "wing-attack"
+      },
+      {
+        "level": 28,
+        "moveId": "confuse-ray"
+      },
+      {
+        "level": 35,
+        "moveId": "air-cutter"
+      },
+      {
+        "level": 42,
+        "moveId": "mean-look"
+      },
+      {
+        "level": 49,
+        "moveId": "poison-fang"
+      },
+      {
+        "level": 56,
+        "moveId": "haze"
+      }
+    ]
+  },
+  {
+    "speciesId": 43,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "absorb"
+      },
+      {
+        "level": 7,
+        "moveId": "sweet-scent"
+      },
+      {
+        "level": 14,
+        "moveId": "poison-powder"
+      },
+      {
+        "level": 16,
+        "moveId": "stun-spore"
+      },
+      {
+        "level": 18,
+        "moveId": "sleep-powder"
+      },
+      {
+        "level": 23,
+        "moveId": "acid"
+      },
+      {
+        "level": 32,
+        "moveId": "moonlight"
+      },
+      {
+        "level": 39,
+        "moveId": "petal-dance"
+      }
+    ]
+  },
+  {
+    "speciesId": 44,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "absorb"
+      },
+      {
+        "level": 1,
+        "moveId": "poison-powder"
+      },
+      {
+        "level": 1,
+        "moveId": "sweet-scent"
+      },
+      {
+        "level": 16,
+        "moveId": "stun-spore"
+      },
+      {
+        "level": 18,
+        "moveId": "sleep-powder"
+      },
+      {
+        "level": 24,
+        "moveId": "acid"
+      },
+      {
+        "level": 35,
+        "moveId": "moonlight"
+      },
+      {
+        "level": 44,
+        "moveId": "petal-dance"
+      }
+    ]
+  },
+  {
+    "speciesId": 45,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "absorb"
+      },
+      {
+        "level": 1,
+        "moveId": "mega-drain"
+      },
+      {
+        "level": 1,
+        "moveId": "stun-spore"
+      },
+      {
+        "level": 1,
+        "moveId": "aromatherapy"
+      },
+      {
+        "level": 44,
+        "moveId": "petal-dance"
+      }
+    ]
+  },
+  {
+    "speciesId": 46,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "scratch"
+      },
+      {
+        "level": 7,
+        "moveId": "stun-spore"
+      },
+      {
+        "level": 13,
+        "moveId": "poison-powder"
+      },
+      {
+        "level": 19,
+        "moveId": "leech-life"
+      },
+      {
+        "level": 25,
+        "moveId": "spore"
+      },
+      {
+        "level": 31,
+        "moveId": "slash"
+      },
+      {
+        "level": 37,
+        "moveId": "growth"
+      },
+      {
+        "level": 43,
+        "moveId": "giga-drain"
+      },
+      {
+        "level": 49,
+        "moveId": "aromatherapy"
+      }
+    ]
+  },
+  {
+    "speciesId": 47,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "scratch"
+      },
+      {
+        "level": 1,
+        "moveId": "poison-powder"
+      },
+      {
+        "level": 1,
+        "moveId": "stun-spore"
+      },
+      {
+        "level": 19,
+        "moveId": "leech-life"
+      },
+      {
+        "level": 27,
+        "moveId": "spore"
+      },
+      {
+        "level": 35,
+        "moveId": "slash"
+      },
+      {
+        "level": 43,
+        "moveId": "growth"
+      },
+      {
+        "level": 51,
+        "moveId": "giga-drain"
+      },
+      {
+        "level": 59,
+        "moveId": "aromatherapy"
+      }
+    ]
+  },
+  {
+    "speciesId": 48,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "tackle"
+      },
+      {
+        "level": 1,
+        "moveId": "disable"
+      },
+      {
+        "level": 1,
+        "moveId": "foresight"
+      },
+      {
+        "level": 9,
+        "moveId": "supersonic"
+      },
+      {
+        "level": 17,
+        "moveId": "confusion"
+      },
+      {
+        "level": 20,
+        "moveId": "poison-powder"
+      },
+      {
+        "level": 25,
+        "moveId": "leech-life"
+      },
+      {
+        "level": 28,
+        "moveId": "stun-spore"
+      },
+      {
+        "level": 33,
+        "moveId": "psybeam"
+      },
+      {
+        "level": 36,
+        "moveId": "sleep-powder"
+      },
+      {
+        "level": 41,
+        "moveId": "psychic"
+      }
+    ]
+  },
+  {
+    "speciesId": 49,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "tackle"
+      },
+      {
+        "level": 1,
+        "moveId": "supersonic"
+      },
+      {
+        "level": 1,
+        "moveId": "disable"
+      },
+      {
+        "level": 1,
+        "moveId": "foresight"
+      },
+      {
+        "level": 1,
+        "moveId": "silver-wind"
+      },
+      {
+        "level": 17,
+        "moveId": "confusion"
+      },
+      {
+        "level": 20,
+        "moveId": "poison-powder"
+      },
+      {
+        "level": 25,
+        "moveId": "leech-life"
+      },
+      {
+        "level": 28,
+        "moveId": "stun-spore"
+      },
+      {
+        "level": 31,
+        "moveId": "gust"
+      },
+      {
+        "level": 36,
+        "moveId": "psybeam"
+      },
+      {
+        "level": 42,
+        "moveId": "sleep-powder"
+      },
+      {
+        "level": 52,
+        "moveId": "psychic"
+      }
+    ]
+  },
+  {
+    "speciesId": 50,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "scratch"
+      },
+      {
+        "level": 1,
+        "moveId": "sand-attack"
+      },
+      {
+        "level": 5,
+        "moveId": "growl"
+      },
+      {
+        "level": 9,
+        "moveId": "magnitude"
+      },
+      {
+        "level": 17,
+        "moveId": "dig"
+      },
+      {
+        "level": 21,
+        "moveId": "fury-swipes"
+      },
+      {
+        "level": 25,
+        "moveId": "mud-slap"
+      },
+      {
+        "level": 33,
+        "moveId": "slash"
+      },
+      {
+        "level": 41,
+        "moveId": "earthquake"
+      },
+      {
+        "level": 49,
+        "moveId": "fissure"
+      }
+    ]
+  },
+  {
+    "speciesId": 51,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "scratch"
+      },
+      {
+        "level": 1,
+        "moveId": "sand-attack"
+      },
+      {
+        "level": 1,
+        "moveId": "growl"
+      },
+      {
+        "level": 1,
+        "moveId": "tri-attack"
+      },
+      {
+        "level": 9,
+        "moveId": "magnitude"
+      },
+      {
+        "level": 17,
+        "moveId": "dig"
+      },
+      {
+        "level": 21,
+        "moveId": "fury-swipes"
+      },
+      {
+        "level": 25,
+        "moveId": "mud-slap"
+      },
+      {
+        "level": 26,
+        "moveId": "sand-tomb"
+      },
+      {
+        "level": 38,
+        "moveId": "slash"
+      },
+      {
+        "level": 51,
+        "moveId": "earthquake"
+      },
+      {
+        "level": 64,
+        "moveId": "fissure"
+      }
+    ]
+  },
+  {
+    "speciesId": 52,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "scratch"
+      },
+      {
+        "level": 1,
+        "moveId": "growl"
+      },
+      {
+        "level": 10,
+        "moveId": "bite"
+      },
+      {
+        "level": 18,
+        "moveId": "pay-day"
+      },
+      {
+        "level": 25,
+        "moveId": "feint-attack"
+      },
+      {
+        "level": 31,
+        "moveId": "screech"
+      },
+      {
+        "level": 36,
+        "moveId": "fury-swipes"
+      },
+      {
+        "level": 40,
+        "moveId": "slash"
+      },
+      {
+        "level": 43,
+        "moveId": "fake-out"
+      },
+      {
+        "level": 45,
+        "moveId": "swagger"
+      }
+    ]
+  },
+  {
+    "speciesId": 53,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "scratch"
+      },
+      {
+        "level": 1,
+        "moveId": "bite"
+      },
+      {
+        "level": 1,
+        "moveId": "growl"
+      },
+      {
+        "level": 18,
+        "moveId": "pay-day"
+      },
+      {
+        "level": 25,
+        "moveId": "feint-attack"
+      },
+      {
+        "level": 34,
+        "moveId": "screech"
+      },
+      {
+        "level": 42,
+        "moveId": "fury-swipes"
+      },
+      {
+        "level": 49,
+        "moveId": "slash"
+      },
+      {
+        "level": 55,
+        "moveId": "fake-out"
+      },
+      {
+        "level": 61,
+        "moveId": "swagger"
+      }
+    ]
+  },
+  {
+    "speciesId": 54,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "scratch"
+      },
+      {
+        "level": 1,
+        "moveId": "water-sport"
+      },
+      {
+        "level": 5,
+        "moveId": "tail-whip"
+      },
+      {
+        "level": 10,
+        "moveId": "disable"
+      },
+      {
+        "level": 16,
+        "moveId": "confusion"
+      },
+      {
+        "level": 23,
+        "moveId": "screech"
+      },
+      {
+        "level": 31,
+        "moveId": "psych-up"
+      },
+      {
+        "level": 40,
+        "moveId": "fury-swipes"
+      },
+      {
+        "level": 50,
+        "moveId": "hydro-pump"
+      }
+    ]
+  },
+  {
+    "speciesId": 55,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "scratch"
+      },
+      {
+        "level": 1,
+        "moveId": "tail-whip"
+      },
+      {
+        "level": 1,
+        "moveId": "disable"
+      },
+      {
+        "level": 1,
+        "moveId": "water-sport"
+      },
+      {
+        "level": 16,
+        "moveId": "confusion"
+      },
+      {
+        "level": 23,
+        "moveId": "screech"
+      },
+      {
+        "level": 31,
+        "moveId": "psych-up"
+      },
+      {
+        "level": 44,
+        "moveId": "fury-swipes"
+      },
+      {
+        "level": 58,
+        "moveId": "hydro-pump"
+      }
+    ]
+  },
+  {
+    "speciesId": 56,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "scratch"
+      },
+      {
+        "level": 1,
+        "moveId": "leer"
+      },
+      {
+        "level": 6,
+        "moveId": "low-kick"
+      },
+      {
+        "level": 11,
+        "moveId": "karate-chop"
+      },
+      {
+        "level": 16,
+        "moveId": "fury-swipes"
+      },
+      {
+        "level": 21,
+        "moveId": "focus-energy"
+      },
+      {
+        "level": 26,
+        "moveId": "seismic-toss"
+      },
+      {
+        "level": 31,
+        "moveId": "cross-chop"
+      },
+      {
+        "level": 36,
+        "moveId": "swagger"
+      },
+      {
+        "level": 41,
+        "moveId": "screech"
+      },
+      {
+        "level": 46,
+        "moveId": "thrash"
+      }
+    ]
+  },
+  {
+    "speciesId": 57,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "scratch"
+      },
+      {
+        "level": 1,
+        "moveId": "leer"
+      },
+      {
+        "level": 1,
+        "moveId": "low-kick"
+      },
+      {
+        "level": 1,
+        "moveId": "rage"
+      },
+      {
+        "level": 11,
+        "moveId": "karate-chop"
+      },
+      {
+        "level": 16,
+        "moveId": "fury-swipes"
+      },
+      {
+        "level": 21,
+        "moveId": "focus-energy"
+      },
+      {
+        "level": 26,
+        "moveId": "seismic-toss"
+      },
+      {
+        "level": 35,
+        "moveId": "cross-chop"
+      },
+      {
+        "level": 44,
+        "moveId": "swagger"
+      },
+      {
+        "level": 53,
+        "moveId": "screech"
+      },
+      {
+        "level": 62,
+        "moveId": "thrash"
+      }
+    ]
+  },
+  {
+    "speciesId": 58,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "bite"
+      },
+      {
+        "level": 1,
+        "moveId": "roar"
+      },
+      {
+        "level": 7,
+        "moveId": "ember"
+      },
+      {
+        "level": 13,
+        "moveId": "leer"
+      },
+      {
+        "level": 19,
+        "moveId": "odor-sleuth"
+      },
+      {
+        "level": 25,
+        "moveId": "take-down"
+      },
+      {
+        "level": 31,
+        "moveId": "flame-wheel"
+      },
+      {
+        "level": 37,
+        "moveId": "helping-hand"
+      },
+      {
+        "level": 43,
+        "moveId": "agility"
+      },
+      {
+        "level": 49,
+        "moveId": "flamethrower"
+      }
+    ]
+  },
+  {
+    "speciesId": 59,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "bite"
+      },
+      {
+        "level": 1,
+        "moveId": "roar"
+      },
+      {
+        "level": 1,
+        "moveId": "ember"
+      },
+      {
+        "level": 1,
+        "moveId": "odor-sleuth"
+      },
+      {
+        "level": 49,
+        "moveId": "extreme-speed"
+      }
+    ]
+  },
+  {
+    "speciesId": 60,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "bubble"
+      },
+      {
+        "level": 7,
+        "moveId": "hypnosis"
+      },
+      {
+        "level": 13,
+        "moveId": "water-gun"
+      },
+      {
+        "level": 19,
+        "moveId": "double-slap"
+      },
+      {
+        "level": 25,
+        "moveId": "rain-dance"
+      },
+      {
+        "level": 31,
+        "moveId": "body-slam"
+      },
+      {
+        "level": 37,
+        "moveId": "belly-drum"
+      },
+      {
+        "level": 43,
+        "moveId": "hydro-pump"
+      }
+    ]
+  },
+  {
+    "speciesId": 61,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "water-gun"
+      },
+      {
+        "level": 1,
+        "moveId": "hypnosis"
+      },
+      {
+        "level": 1,
+        "moveId": "bubble"
+      },
+      {
+        "level": 19,
+        "moveId": "double-slap"
+      },
+      {
+        "level": 27,
+        "moveId": "rain-dance"
+      },
+      {
+        "level": 35,
+        "moveId": "body-slam"
+      },
+      {
+        "level": 43,
+        "moveId": "belly-drum"
+      },
+      {
+        "level": 51,
+        "moveId": "hydro-pump"
+      }
+    ]
+  },
+  {
+    "speciesId": 62,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "double-slap"
+      },
+      {
+        "level": 1,
+        "moveId": "water-gun"
+      },
+      {
+        "level": 1,
+        "moveId": "submission"
+      },
+      {
+        "level": 1,
+        "moveId": "hypnosis"
+      },
+      {
+        "level": 51,
+        "moveId": "mind-reader"
+      }
+    ]
+  },
+  {
+    "speciesId": 63,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "teleport"
+      }
+    ]
+  },
+  {
+    "speciesId": 64,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "confusion"
+      },
+      {
+        "level": 1,
+        "moveId": "teleport"
+      },
+      {
+        "level": 1,
+        "moveId": "kinesis"
+      },
+      {
+        "level": 18,
+        "moveId": "disable"
+      },
+      {
+        "level": 21,
+        "moveId": "psybeam"
+      },
+      {
+        "level": 23,
+        "moveId": "reflect"
+      },
+      {
+        "level": 25,
+        "moveId": "recover"
+      },
+      {
+        "level": 30,
+        "moveId": "future-sight"
+      },
+      {
+        "level": 33,
+        "moveId": "role-play"
+      },
+      {
+        "level": 36,
+        "moveId": "psychic"
+      },
+      {
+        "level": 43,
+        "moveId": "trick"
+      }
+    ]
+  },
+  {
+    "speciesId": 65,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "confusion"
+      },
+      {
+        "level": 1,
+        "moveId": "teleport"
+      },
+      {
+        "level": 1,
+        "moveId": "kinesis"
+      },
+      {
+        "level": 18,
+        "moveId": "disable"
+      },
+      {
+        "level": 21,
+        "moveId": "psybeam"
+      },
+      {
+        "level": 23,
+        "moveId": "reflect"
+      },
+      {
+        "level": 25,
+        "moveId": "recover"
+      },
+      {
+        "level": 30,
+        "moveId": "future-sight"
+      },
+      {
+        "level": 33,
+        "moveId": "calm-mind"
+      },
+      {
+        "level": 36,
+        "moveId": "psychic"
+      },
+      {
+        "level": 43,
+        "moveId": "trick"
+      }
+    ]
+  },
+  {
+    "speciesId": 66,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "leer"
+      },
+      {
+        "level": 1,
+        "moveId": "low-kick"
+      },
+      {
+        "level": 7,
+        "moveId": "focus-energy"
+      },
+      {
+        "level": 13,
+        "moveId": "karate-chop"
+      },
+      {
+        "level": 19,
+        "moveId": "seismic-toss"
+      },
+      {
+        "level": 22,
+        "moveId": "foresight"
+      },
+      {
+        "level": 25,
+        "moveId": "revenge"
+      },
+      {
+        "level": 31,
+        "moveId": "vital-throw"
+      },
+      {
+        "level": 37,
+        "moveId": "submission"
+      },
+      {
+        "level": 40,
+        "moveId": "cross-chop"
+      },
+      {
+        "level": 43,
+        "moveId": "scary-face"
+      },
+      {
+        "level": 49,
+        "moveId": "dynamic-punch"
+      }
+    ]
+  },
+  {
+    "speciesId": 67,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "leer"
+      },
+      {
+        "level": 1,
+        "moveId": "low-kick"
+      },
+      {
+        "level": 1,
+        "moveId": "focus-energy"
+      },
+      {
+        "level": 13,
+        "moveId": "karate-chop"
+      },
+      {
+        "level": 19,
+        "moveId": "seismic-toss"
+      },
+      {
+        "level": 22,
+        "moveId": "foresight"
+      },
+      {
+        "level": 25,
+        "moveId": "revenge"
+      },
+      {
+        "level": 33,
+        "moveId": "vital-throw"
+      },
+      {
+        "level": 41,
+        "moveId": "submission"
+      },
+      {
+        "level": 46,
+        "moveId": "cross-chop"
+      },
+      {
+        "level": 51,
+        "moveId": "scary-face"
+      },
+      {
+        "level": 59,
+        "moveId": "dynamic-punch"
+      }
+    ]
+  },
+  {
+    "speciesId": 68,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "leer"
+      },
+      {
+        "level": 1,
+        "moveId": "low-kick"
+      },
+      {
+        "level": 1,
+        "moveId": "focus-energy"
+      },
+      {
+        "level": 13,
+        "moveId": "karate-chop"
+      },
+      {
+        "level": 19,
+        "moveId": "seismic-toss"
+      },
+      {
+        "level": 22,
+        "moveId": "foresight"
+      },
+      {
+        "level": 25,
+        "moveId": "revenge"
+      },
+      {
+        "level": 33,
+        "moveId": "vital-throw"
+      },
+      {
+        "level": 41,
+        "moveId": "submission"
+      },
+      {
+        "level": 46,
+        "moveId": "cross-chop"
+      },
+      {
+        "level": 51,
+        "moveId": "scary-face"
+      },
+      {
+        "level": 59,
+        "moveId": "dynamic-punch"
+      }
+    ]
+  },
+  {
+    "speciesId": 69,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "vine-whip"
+      },
+      {
+        "level": 6,
+        "moveId": "growth"
+      },
+      {
+        "level": 11,
+        "moveId": "wrap"
+      },
+      {
+        "level": 15,
+        "moveId": "sleep-powder"
+      },
+      {
+        "level": 17,
+        "moveId": "poison-powder"
+      },
+      {
+        "level": 19,
+        "moveId": "stun-spore"
+      },
+      {
+        "level": 23,
+        "moveId": "acid"
+      },
+      {
+        "level": 30,
+        "moveId": "sweet-scent"
+      },
+      {
+        "level": 37,
+        "moveId": "razor-leaf"
+      },
+      {
+        "level": 45,
+        "moveId": "slam"
+      }
+    ]
+  },
+  {
+    "speciesId": 70,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "vine-whip"
+      },
+      {
+        "level": 1,
+        "moveId": "wrap"
+      },
+      {
+        "level": 1,
+        "moveId": "growth"
+      },
+      {
+        "level": 15,
+        "moveId": "sleep-powder"
+      },
+      {
+        "level": 17,
+        "moveId": "poison-powder"
+      },
+      {
+        "level": 19,
+        "moveId": "stun-spore"
+      },
+      {
+        "level": 24,
+        "moveId": "acid"
+      },
+      {
+        "level": 33,
+        "moveId": "sweet-scent"
+      },
+      {
+        "level": 42,
+        "moveId": "razor-leaf"
+      },
+      {
+        "level": 54,
+        "moveId": "slam"
+      }
+    ]
+  },
+  {
+    "speciesId": 71,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "vine-whip"
+      },
+      {
+        "level": 1,
+        "moveId": "razor-leaf"
+      },
+      {
+        "level": 1,
+        "moveId": "sleep-powder"
+      },
+      {
+        "level": 1,
+        "moveId": "sweet-scent"
+      },
+      {
+        "level": 1,
+        "moveId": "stockpile"
+      },
+      {
+        "level": 1,
+        "moveId": "spit-up"
+      },
+      {
+        "level": 1,
+        "moveId": "swallow"
+      }
+    ]
+  },
+  {
+    "speciesId": 72,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "poison-sting"
+      },
+      {
+        "level": 6,
+        "moveId": "supersonic"
+      },
+      {
+        "level": 12,
+        "moveId": "constrict"
+      },
+      {
+        "level": 19,
+        "moveId": "acid"
+      },
+      {
+        "level": 25,
+        "moveId": "bubble-beam"
+      },
+      {
+        "level": 30,
+        "moveId": "wrap"
+      },
+      {
+        "level": 36,
+        "moveId": "barrier"
+      },
+      {
+        "level": 43,
+        "moveId": "screech"
+      },
+      {
+        "level": 49,
+        "moveId": "hydro-pump"
+      }
+    ]
+  },
+  {
+    "speciesId": 73,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "poison-sting"
+      },
+      {
+        "level": 1,
+        "moveId": "supersonic"
+      },
+      {
+        "level": 1,
+        "moveId": "constrict"
+      },
+      {
+        "level": 19,
+        "moveId": "acid"
+      },
+      {
+        "level": 25,
+        "moveId": "bubble-beam"
+      },
+      {
+        "level": 30,
+        "moveId": "wrap"
+      },
+      {
+        "level": 38,
+        "moveId": "barrier"
+      },
+      {
+        "level": 47,
+        "moveId": "screech"
+      },
+      {
+        "level": 55,
+        "moveId": "hydro-pump"
+      }
+    ]
+  },
+  {
+    "speciesId": 74,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "tackle"
+      },
+      {
+        "level": 1,
+        "moveId": "defense-curl"
+      },
+      {
+        "level": 6,
+        "moveId": "mud-sport"
+      },
+      {
+        "level": 11,
+        "moveId": "rock-throw"
+      },
+      {
+        "level": 16,
+        "moveId": "magnitude"
+      },
+      {
+        "level": 21,
+        "moveId": "self-destruct"
+      },
+      {
+        "level": 26,
+        "moveId": "rollout"
+      },
+      {
+        "level": 31,
+        "moveId": "rock-blast"
+      },
+      {
+        "level": 36,
+        "moveId": "earthquake"
+      },
+      {
+        "level": 41,
+        "moveId": "explosion"
+      },
+      {
+        "level": 46,
+        "moveId": "double-edge"
+      }
+    ]
+  },
+  {
+    "speciesId": 75,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "tackle"
+      },
+      {
+        "level": 1,
+        "moveId": "rock-throw"
+      },
+      {
+        "level": 1,
+        "moveId": "defense-curl"
+      },
+      {
+        "level": 1,
+        "moveId": "mud-sport"
+      },
+      {
+        "level": 16,
+        "moveId": "magnitude"
+      },
+      {
+        "level": 21,
+        "moveId": "self-destruct"
+      },
+      {
+        "level": 29,
+        "moveId": "rollout"
+      },
+      {
+        "level": 37,
+        "moveId": "rock-blast"
+      },
+      {
+        "level": 45,
+        "moveId": "earthquake"
+      },
+      {
+        "level": 53,
+        "moveId": "explosion"
+      },
+      {
+        "level": 62,
+        "moveId": "double-edge"
+      }
+    ]
+  },
+  {
+    "speciesId": 76,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "tackle"
+      },
+      {
+        "level": 1,
+        "moveId": "rock-throw"
+      },
+      {
+        "level": 1,
+        "moveId": "defense-curl"
+      },
+      {
+        "level": 1,
+        "moveId": "mud-sport"
+      },
+      {
+        "level": 16,
+        "moveId": "magnitude"
+      },
+      {
+        "level": 21,
+        "moveId": "self-destruct"
+      },
+      {
+        "level": 29,
+        "moveId": "rollout"
+      },
+      {
+        "level": 37,
+        "moveId": "rock-blast"
+      },
+      {
+        "level": 45,
+        "moveId": "earthquake"
+      },
+      {
+        "level": 53,
+        "moveId": "explosion"
+      },
+      {
+        "level": 62,
+        "moveId": "double-edge"
+      }
+    ]
+  },
+  {
+    "speciesId": 77,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "quick-attack"
+      },
+      {
+        "level": 5,
+        "moveId": "growl"
+      },
+      {
+        "level": 9,
+        "moveId": "tail-whip"
+      },
+      {
+        "level": 14,
+        "moveId": "ember"
+      },
+      {
+        "level": 19,
+        "moveId": "stomp"
+      },
+      {
+        "level": 25,
+        "moveId": "fire-spin"
+      },
+      {
+        "level": 31,
+        "moveId": "take-down"
+      },
+      {
+        "level": 38,
+        "moveId": "agility"
+      },
+      {
+        "level": 45,
+        "moveId": "bounce"
+      },
+      {
+        "level": 53,
+        "moveId": "fire-blast"
+      }
+    ]
+  },
+  {
+    "speciesId": 78,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "tail-whip"
+      },
+      {
+        "level": 1,
+        "moveId": "growl"
+      },
+      {
+        "level": 1,
+        "moveId": "ember"
+      },
+      {
+        "level": 1,
+        "moveId": "quick-attack"
+      },
+      {
+        "level": 19,
+        "moveId": "stomp"
+      },
+      {
+        "level": 25,
+        "moveId": "fire-spin"
+      },
+      {
+        "level": 31,
+        "moveId": "take-down"
+      },
+      {
+        "level": 38,
+        "moveId": "agility"
+      },
+      {
+        "level": 40,
+        "moveId": "fury-attack"
+      },
+      {
+        "level": 50,
+        "moveId": "bounce"
+      },
+      {
+        "level": 63,
+        "moveId": "fire-blast"
+      }
+    ]
+  },
+  {
+    "speciesId": 79,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "tackle"
+      },
+      {
+        "level": 1,
+        "moveId": "curse"
+      },
+      {
+        "level": 1,
+        "moveId": "yawn"
+      },
+      {
+        "level": 6,
+        "moveId": "growl"
+      },
+      {
+        "level": 13,
+        "moveId": "water-gun"
+      },
+      {
+        "level": 17,
+        "moveId": "confusion"
+      },
+      {
+        "level": 24,
+        "moveId": "disable"
+      },
+      {
+        "level": 29,
+        "moveId": "headbutt"
+      },
+      {
+        "level": 36,
+        "moveId": "amnesia"
+      },
+      {
+        "level": 40,
+        "moveId": "psychic"
+      },
+      {
+        "level": 47,
+        "moveId": "psych-up"
+      }
+    ]
+  },
+  {
+    "speciesId": 80,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "tackle"
+      },
+      {
+        "level": 1,
+        "moveId": "growl"
+      },
+      {
+        "level": 1,
+        "moveId": "curse"
+      },
+      {
+        "level": 1,
+        "moveId": "yawn"
+      },
+      {
+        "level": 13,
+        "moveId": "water-gun"
+      },
+      {
+        "level": 17,
+        "moveId": "confusion"
+      },
+      {
+        "level": 24,
+        "moveId": "disable"
+      },
+      {
+        "level": 29,
+        "moveId": "headbutt"
+      },
+      {
+        "level": 36,
+        "moveId": "amnesia"
+      },
+      {
+        "level": 37,
+        "moveId": "withdraw"
+      },
+      {
+        "level": 44,
+        "moveId": "psychic"
+      },
+      {
+        "level": 55,
+        "moveId": "psych-up"
+      }
+    ]
+  },
+  {
+    "speciesId": 81,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "tackle"
+      },
+      {
+        "level": 1,
+        "moveId": "metal-sound"
+      },
+      {
+        "level": 6,
+        "moveId": "thunder-shock"
+      },
+      {
+        "level": 11,
+        "moveId": "supersonic"
+      },
+      {
+        "level": 16,
+        "moveId": "sonic-boom"
+      },
+      {
+        "level": 21,
+        "moveId": "thunder-wave"
+      },
+      {
+        "level": 26,
+        "moveId": "spark"
+      },
+      {
+        "level": 32,
+        "moveId": "lock-on"
+      },
+      {
+        "level": 38,
+        "moveId": "swift"
+      },
+      {
+        "level": 44,
+        "moveId": "screech"
+      },
+      {
+        "level": 50,
+        "moveId": "zap-cannon"
+      }
+    ]
+  },
+  {
+    "speciesId": 82,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "tackle"
+      },
+      {
+        "level": 1,
+        "moveId": "supersonic"
+      },
+      {
+        "level": 1,
+        "moveId": "thunder-shock"
+      },
+      {
+        "level": 1,
+        "moveId": "metal-sound"
+      },
+      {
+        "level": 16,
+        "moveId": "sonic-boom"
+      },
+      {
+        "level": 21,
+        "moveId": "thunder-wave"
+      },
+      {
+        "level": 26,
+        "moveId": "spark"
+      },
+      {
+        "level": 35,
+        "moveId": "lock-on"
+      },
+      {
+        "level": 44,
+        "moveId": "tri-attack"
+      },
+      {
+        "level": 53,
+        "moveId": "screech"
+      },
+      {
+        "level": 62,
+        "moveId": "zap-cannon"
+      }
+    ]
+  },
+  {
+    "speciesId": 83,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "peck"
+      },
+      {
+        "level": 6,
+        "moveId": "sand-attack"
+      },
+      {
+        "level": 11,
+        "moveId": "leer"
+      },
+      {
+        "level": 16,
+        "moveId": "fury-attack"
+      },
+      {
+        "level": 21,
+        "moveId": "knock-off"
+      },
+      {
+        "level": 26,
+        "moveId": "fury-cutter"
+      },
+      {
+        "level": 31,
+        "moveId": "swords-dance"
+      },
+      {
+        "level": 36,
+        "moveId": "agility"
+      },
+      {
+        "level": 41,
+        "moveId": "slash"
+      },
+      {
+        "level": 46,
+        "moveId": "false-swipe"
+      }
+    ]
+  },
+  {
+    "speciesId": 84,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "growl"
+      },
+      {
+        "level": 1,
+        "moveId": "peck"
+      },
+      {
+        "level": 9,
+        "moveId": "pursuit"
+      },
+      {
+        "level": 13,
+        "moveId": "fury-attack"
+      },
+      {
+        "level": 21,
+        "moveId": "tri-attack"
+      },
+      {
+        "level": 25,
+        "moveId": "rage"
+      },
+      {
+        "level": 33,
+        "moveId": "uproar"
+      },
+      {
+        "level": 37,
+        "moveId": "drill-peck"
+      },
+      {
+        "level": 45,
+        "moveId": "agility"
+      }
+    ]
+  },
+  {
+    "speciesId": 85,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "fury-attack"
+      },
+      {
+        "level": 1,
+        "moveId": "growl"
+      },
+      {
+        "level": 1,
+        "moveId": "peck"
+      },
+      {
+        "level": 1,
+        "moveId": "pursuit"
+      },
+      {
+        "level": 21,
+        "moveId": "tri-attack"
+      },
+      {
+        "level": 25,
+        "moveId": "rage"
+      },
+      {
+        "level": 38,
+        "moveId": "uproar"
+      },
+      {
+        "level": 47,
+        "moveId": "drill-peck"
+      },
+      {
+        "level": 60,
+        "moveId": "agility"
+      }
+    ]
+  },
+  {
+    "speciesId": 86,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "headbutt"
+      },
+      {
+        "level": 9,
+        "moveId": "growl"
+      },
+      {
+        "level": 17,
+        "moveId": "icy-wind"
+      },
+      {
+        "level": 21,
+        "moveId": "aurora-beam"
+      },
+      {
+        "level": 29,
+        "moveId": "rest"
+      },
+      {
+        "level": 37,
+        "moveId": "take-down"
+      },
+      {
+        "level": 41,
+        "moveId": "ice-beam"
+      },
+      {
+        "level": 49,
+        "moveId": "safeguard"
+      }
+    ]
+  },
+  {
+    "speciesId": 87,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "headbutt"
+      },
+      {
+        "level": 1,
+        "moveId": "growl"
+      },
+      {
+        "level": 1,
+        "moveId": "aurora-beam"
+      },
+      {
+        "level": 1,
+        "moveId": "icy-wind"
+      },
+      {
+        "level": 1,
+        "moveId": "signal-beam"
+      },
+      {
+        "level": 29,
+        "moveId": "rest"
+      },
+      {
+        "level": 34,
+        "moveId": "sheer-cold"
+      },
+      {
+        "level": 42,
+        "moveId": "take-down"
+      },
+      {
+        "level": 51,
+        "moveId": "ice-beam"
+      },
+      {
+        "level": 64,
+        "moveId": "safeguard"
+      }
+    ]
+  },
+  {
+    "speciesId": 88,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "pound"
+      },
+      {
+        "level": 1,
+        "moveId": "poison-gas"
+      },
+      {
+        "level": 4,
+        "moveId": "harden"
+      },
+      {
+        "level": 8,
+        "moveId": "disable"
+      },
+      {
+        "level": 13,
+        "moveId": "sludge"
+      },
+      {
+        "level": 19,
+        "moveId": "minimize"
+      },
+      {
+        "level": 26,
+        "moveId": "screech"
+      },
+      {
+        "level": 34,
+        "moveId": "acid-armor"
+      },
+      {
+        "level": 43,
+        "moveId": "sludge-bomb"
+      },
+      {
+        "level": 53,
+        "moveId": "memento"
+      }
+    ]
+  },
+  {
+    "speciesId": 89,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "pound"
+      },
+      {
+        "level": 1,
+        "moveId": "harden"
+      },
+      {
+        "level": 1,
+        "moveId": "poison-gas"
+      },
+      {
+        "level": 8,
+        "moveId": "disable"
+      },
+      {
+        "level": 13,
+        "moveId": "sludge"
+      },
+      {
+        "level": 19,
+        "moveId": "minimize"
+      },
+      {
+        "level": 26,
+        "moveId": "screech"
+      },
+      {
+        "level": 34,
+        "moveId": "acid-armor"
+      },
+      {
+        "level": 47,
+        "moveId": "sludge-bomb"
+      },
+      {
+        "level": 61,
+        "moveId": "memento"
+      }
+    ]
+  },
+  {
+    "speciesId": 90,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "tackle"
+      },
+      {
+        "level": 1,
+        "moveId": "withdraw"
+      },
+      {
+        "level": 8,
+        "moveId": "icicle-spear"
+      },
+      {
+        "level": 15,
+        "moveId": "supersonic"
+      },
+      {
+        "level": 22,
+        "moveId": "aurora-beam"
+      },
+      {
+        "level": 29,
+        "moveId": "protect"
+      },
+      {
+        "level": 36,
+        "moveId": "leer"
+      },
+      {
+        "level": 43,
+        "moveId": "clamp"
+      },
+      {
+        "level": 50,
+        "moveId": "ice-beam"
+      }
+    ]
+  },
+  {
+    "speciesId": 91,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "supersonic"
+      },
+      {
+        "level": 1,
+        "moveId": "aurora-beam"
+      },
+      {
+        "level": 1,
+        "moveId": "withdraw"
+      },
+      {
+        "level": 1,
+        "moveId": "protect"
+      },
+      {
+        "level": 36,
+        "moveId": "spikes"
+      },
+      {
+        "level": 43,
+        "moveId": "spike-cannon"
+      }
+    ]
+  },
+  {
+    "speciesId": 92,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "hypnosis"
+      },
+      {
+        "level": 1,
+        "moveId": "lick"
+      },
+      {
+        "level": 8,
+        "moveId": "spite"
+      },
+      {
+        "level": 13,
+        "moveId": "curse"
+      },
+      {
+        "level": 16,
+        "moveId": "night-shade"
+      },
+      {
+        "level": 21,
+        "moveId": "confuse-ray"
+      },
+      {
+        "level": 28,
+        "moveId": "dream-eater"
+      },
+      {
+        "level": 33,
+        "moveId": "destiny-bond"
+      },
+      {
+        "level": 36,
+        "moveId": "shadow-ball"
+      },
+      {
+        "level": 41,
+        "moveId": "nightmare"
+      },
+      {
+        "level": 48,
+        "moveId": "mean-look"
+      }
+    ]
+  },
+  {
+    "speciesId": 93,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "hypnosis"
+      },
+      {
+        "level": 1,
+        "moveId": "lick"
+      },
+      {
+        "level": 1,
+        "moveId": "spite"
+      },
+      {
+        "level": 13,
+        "moveId": "curse"
+      },
+      {
+        "level": 16,
+        "moveId": "night-shade"
+      },
+      {
+        "level": 21,
+        "moveId": "confuse-ray"
+      },
+      {
+        "level": 25,
+        "moveId": "shadow-punch"
+      },
+      {
+        "level": 31,
+        "moveId": "dream-eater"
+      },
+      {
+        "level": 39,
+        "moveId": "destiny-bond"
+      },
+      {
+        "level": 45,
+        "moveId": "shadow-ball"
+      },
+      {
+        "level": 53,
+        "moveId": "nightmare"
+      },
+      {
+        "level": 64,
+        "moveId": "mean-look"
+      }
+    ]
+  },
+  {
+    "speciesId": 94,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "hypnosis"
+      },
+      {
+        "level": 1,
+        "moveId": "lick"
+      },
+      {
+        "level": 1,
+        "moveId": "spite"
+      },
+      {
+        "level": 13,
+        "moveId": "curse"
+      },
+      {
+        "level": 16,
+        "moveId": "night-shade"
+      },
+      {
+        "level": 21,
+        "moveId": "confuse-ray"
+      },
+      {
+        "level": 25,
+        "moveId": "shadow-punch"
+      },
+      {
+        "level": 31,
+        "moveId": "dream-eater"
+      },
+      {
+        "level": 39,
+        "moveId": "destiny-bond"
+      },
+      {
+        "level": 45,
+        "moveId": "shadow-ball"
+      },
+      {
+        "level": 53,
+        "moveId": "nightmare"
+      },
+      {
+        "level": 64,
+        "moveId": "mean-look"
+      }
+    ]
+  },
+  {
+    "speciesId": 95,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "tackle"
+      },
+      {
+        "level": 1,
+        "moveId": "screech"
+      },
+      {
+        "level": 8,
+        "moveId": "bind"
+      },
+      {
+        "level": 12,
+        "moveId": "rock-throw"
+      },
+      {
+        "level": 19,
+        "moveId": "harden"
+      },
+      {
+        "level": 23,
+        "moveId": "rage"
+      },
+      {
+        "level": 30,
+        "moveId": "dragon-breath"
+      },
+      {
+        "level": 34,
+        "moveId": "sandstorm"
+      },
+      {
+        "level": 41,
+        "moveId": "slam"
+      },
+      {
+        "level": 45,
+        "moveId": "iron-tail"
+      },
+      {
+        "level": 52,
+        "moveId": "sand-tomb"
+      },
+      {
+        "level": 56,
+        "moveId": "double-edge"
+      }
+    ]
+  },
+  {
+    "speciesId": 96,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "pound"
+      },
+      {
+        "level": 1,
+        "moveId": "hypnosis"
+      },
+      {
+        "level": 7,
+        "moveId": "disable"
+      },
+      {
+        "level": 11,
+        "moveId": "confusion"
+      },
+      {
+        "level": 17,
+        "moveId": "headbutt"
+      },
+      {
+        "level": 21,
+        "moveId": "poison-gas"
+      },
+      {
+        "level": 27,
+        "moveId": "meditate"
+      },
+      {
+        "level": 31,
+        "moveId": "psychic"
+      },
+      {
+        "level": 37,
+        "moveId": "psych-up"
+      },
+      {
+        "level": 41,
+        "moveId": "swagger"
+      },
+      {
+        "level": 47,
+        "moveId": "future-sight"
+      }
+    ]
+  },
+  {
+    "speciesId": 97,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "pound"
+      },
+      {
+        "level": 1,
+        "moveId": "disable"
+      },
+      {
+        "level": 1,
+        "moveId": "confusion"
+      },
+      {
+        "level": 1,
+        "moveId": "hypnosis"
+      },
+      {
+        "level": 1,
+        "moveId": "nightmare"
+      },
+      {
+        "level": 17,
+        "moveId": "headbutt"
+      },
+      {
+        "level": 21,
+        "moveId": "poison-gas"
+      },
+      {
+        "level": 29,
+        "moveId": "meditate"
+      },
+      {
+        "level": 35,
+        "moveId": "psychic"
+      },
+      {
+        "level": 43,
+        "moveId": "psych-up"
+      },
+      {
+        "level": 49,
+        "moveId": "swagger"
+      },
+      {
+        "level": 57,
+        "moveId": "future-sight"
+      }
+    ]
+  },
+  {
+    "speciesId": 98,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "bubble"
+      },
+      {
+        "level": 5,
+        "moveId": "leer"
+      },
+      {
+        "level": 12,
+        "moveId": "vice-grip"
+      },
+      {
+        "level": 16,
+        "moveId": "harden"
+      },
+      {
+        "level": 23,
+        "moveId": "mud-shot"
+      },
+      {
+        "level": 27,
+        "moveId": "stomp"
+      },
+      {
+        "level": 34,
+        "moveId": "guillotine"
+      },
+      {
+        "level": 38,
+        "moveId": "protect"
+      },
+      {
+        "level": 45,
+        "moveId": "crabhammer"
+      },
+      {
+        "level": 49,
+        "moveId": "flail"
+      }
+    ]
+  },
+  {
+    "speciesId": 99,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "vice-grip"
+      },
+      {
+        "level": 1,
+        "moveId": "leer"
+      },
+      {
+        "level": 1,
+        "moveId": "harden"
+      },
+      {
+        "level": 1,
+        "moveId": "bubble"
+      },
+      {
+        "level": 1,
+        "moveId": "metal-claw"
+      },
+      {
+        "level": 23,
+        "moveId": "mud-shot"
+      },
+      {
+        "level": 27,
+        "moveId": "stomp"
+      },
+      {
+        "level": 38,
+        "moveId": "guillotine"
+      },
+      {
+        "level": 42,
+        "moveId": "protect"
+      },
+      {
+        "level": 57,
+        "moveId": "crabhammer"
+      },
+      {
+        "level": 65,
+        "moveId": "flail"
+      }
+    ]
+  },
+  {
+    "speciesId": 100,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "tackle"
+      },
+      {
+        "level": 1,
+        "moveId": "charge"
+      },
+      {
+        "level": 8,
+        "moveId": "screech"
+      },
+      {
+        "level": 15,
+        "moveId": "sonic-boom"
+      },
+      {
+        "level": 21,
+        "moveId": "spark"
+      },
+      {
+        "level": 27,
+        "moveId": "self-destruct"
+      },
+      {
+        "level": 32,
+        "moveId": "rollout"
+      },
+      {
+        "level": 37,
+        "moveId": "light-screen"
+      },
+      {
+        "level": 42,
+        "moveId": "swift"
+      },
+      {
+        "level": 46,
+        "moveId": "explosion"
+      },
+      {
+        "level": 49,
+        "moveId": "mirror-coat"
+      }
+    ]
+  },
+  {
+    "speciesId": 101,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "tackle"
+      },
+      {
+        "level": 1,
+        "moveId": "sonic-boom"
+      },
+      {
+        "level": 1,
+        "moveId": "screech"
+      },
+      {
+        "level": 1,
+        "moveId": "charge"
+      },
+      {
+        "level": 21,
+        "moveId": "spark"
+      },
+      {
+        "level": 27,
+        "moveId": "self-destruct"
+      },
+      {
+        "level": 34,
+        "moveId": "rollout"
+      },
+      {
+        "level": 41,
+        "moveId": "light-screen"
+      },
+      {
+        "level": 48,
+        "moveId": "swift"
+      },
+      {
+        "level": 54,
+        "moveId": "explosion"
+      },
+      {
+        "level": 59,
+        "moveId": "mirror-coat"
+      }
+    ]
+  },
+  {
+    "speciesId": 102,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "hypnosis"
+      },
+      {
+        "level": 1,
+        "moveId": "barrage"
+      },
+      {
+        "level": 1,
+        "moveId": "uproar"
+      },
+      {
+        "level": 7,
+        "moveId": "reflect"
+      },
+      {
+        "level": 13,
+        "moveId": "leech-seed"
+      },
+      {
+        "level": 19,
+        "moveId": "confusion"
+      },
+      {
+        "level": 25,
+        "moveId": "stun-spore"
+      },
+      {
+        "level": 31,
+        "moveId": "poison-powder"
+      },
+      {
+        "level": 37,
+        "moveId": "sleep-powder"
+      },
+      {
+        "level": 43,
+        "moveId": "solar-beam"
+      }
+    ]
+  },
+  {
+    "speciesId": 103,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "confusion"
+      },
+      {
+        "level": 1,
+        "moveId": "hypnosis"
+      },
+      {
+        "level": 1,
+        "moveId": "barrage"
+      },
+      {
+        "level": 19,
+        "moveId": "stomp"
+      },
+      {
+        "level": 31,
+        "moveId": "egg-bomb"
+      }
+    ]
+  },
+  {
+    "speciesId": 104,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "growl"
+      },
+      {
+        "level": 5,
+        "moveId": "tail-whip"
+      },
+      {
+        "level": 9,
+        "moveId": "bone-club"
+      },
+      {
+        "level": 13,
+        "moveId": "headbutt"
+      },
+      {
+        "level": 17,
+        "moveId": "leer"
+      },
+      {
+        "level": 21,
+        "moveId": "focus-energy"
+      },
+      {
+        "level": 25,
+        "moveId": "bonemerang"
+      },
+      {
+        "level": 29,
+        "moveId": "rage"
+      },
+      {
+        "level": 33,
+        "moveId": "false-swipe"
+      },
+      {
+        "level": 37,
+        "moveId": "thrash"
+      },
+      {
+        "level": 41,
+        "moveId": "bone-rush"
+      },
+      {
+        "level": 45,
+        "moveId": "double-edge"
+      }
+    ]
+  },
+  {
+    "speciesId": 105,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "headbutt"
+      },
+      {
+        "level": 1,
+        "moveId": "tail-whip"
+      },
+      {
+        "level": 1,
+        "moveId": "growl"
+      },
+      {
+        "level": 1,
+        "moveId": "bone-club"
+      },
+      {
+        "level": 17,
+        "moveId": "leer"
+      },
+      {
+        "level": 21,
+        "moveId": "focus-energy"
+      },
+      {
+        "level": 25,
+        "moveId": "bonemerang"
+      },
+      {
+        "level": 32,
+        "moveId": "rage"
+      },
+      {
+        "level": 39,
+        "moveId": "false-swipe"
+      },
+      {
+        "level": 46,
+        "moveId": "thrash"
+      },
+      {
+        "level": 53,
+        "moveId": "bone-rush"
+      },
+      {
+        "level": 61,
+        "moveId": "double-edge"
+      }
+    ]
+  },
+  {
+    "speciesId": 106,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "double-kick"
+      },
+      {
+        "level": 1,
+        "moveId": "revenge"
+      },
+      {
+        "level": 6,
+        "moveId": "meditate"
+      },
+      {
+        "level": 11,
+        "moveId": "rolling-kick"
+      },
+      {
+        "level": 16,
+        "moveId": "jump-kick"
+      },
+      {
+        "level": 20,
+        "moveId": "brick-break"
+      },
+      {
+        "level": 21,
+        "moveId": "focus-energy"
+      },
+      {
+        "level": 26,
+        "moveId": "high-jump-kick"
+      },
+      {
+        "level": 31,
+        "moveId": "mind-reader"
+      },
+      {
+        "level": 36,
+        "moveId": "foresight"
+      },
+      {
+        "level": 41,
+        "moveId": "endure"
+      },
+      {
+        "level": 46,
+        "moveId": "mega-kick"
+      },
+      {
+        "level": 51,
+        "moveId": "reversal"
+      }
+    ]
+  },
+  {
+    "speciesId": 107,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "comet-punch"
+      },
+      {
+        "level": 1,
+        "moveId": "revenge"
+      },
+      {
+        "level": 7,
+        "moveId": "agility"
+      },
+      {
+        "level": 13,
+        "moveId": "pursuit"
+      },
+      {
+        "level": 20,
+        "moveId": "mach-punch"
+      },
+      {
+        "level": 26,
+        "moveId": "fire-punch"
+      },
+      {
+        "level": 26,
+        "moveId": "ice-punch"
+      },
+      {
+        "level": 26,
+        "moveId": "thunder-punch"
+      },
+      {
+        "level": 32,
+        "moveId": "sky-uppercut"
+      },
+      {
+        "level": 38,
+        "moveId": "mega-punch"
+      },
+      {
+        "level": 44,
+        "moveId": "detect"
+      },
+      {
+        "level": 50,
+        "moveId": "counter"
+      }
+    ]
+  },
+  {
+    "speciesId": 108,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "lick"
+      },
+      {
+        "level": 7,
+        "moveId": "supersonic"
+      },
+      {
+        "level": 12,
+        "moveId": "defense-curl"
+      },
+      {
+        "level": 18,
+        "moveId": "knock-off"
+      },
+      {
+        "level": 23,
+        "moveId": "stomp"
+      },
+      {
+        "level": 29,
+        "moveId": "wrap"
+      },
+      {
+        "level": 34,
+        "moveId": "disable"
+      },
+      {
+        "level": 40,
+        "moveId": "slam"
+      },
+      {
+        "level": 45,
+        "moveId": "screech"
+      },
+      {
+        "level": 51,
+        "moveId": "refresh"
+      }
+    ]
+  },
+  {
+    "speciesId": 109,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "tackle"
+      },
+      {
+        "level": 1,
+        "moveId": "poison-gas"
+      },
+      {
+        "level": 9,
+        "moveId": "smog"
+      },
+      {
+        "level": 17,
+        "moveId": "self-destruct"
+      },
+      {
+        "level": 21,
+        "moveId": "sludge"
+      },
+      {
+        "level": 25,
+        "moveId": "smokescreen"
+      },
+      {
+        "level": 33,
+        "moveId": "haze"
+      },
+      {
+        "level": 41,
+        "moveId": "explosion"
+      },
+      {
+        "level": 45,
+        "moveId": "destiny-bond"
+      },
+      {
+        "level": 49,
+        "moveId": "memento"
+      }
+    ]
+  },
+  {
+    "speciesId": 110,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "tackle"
+      },
+      {
+        "level": 1,
+        "moveId": "self-destruct"
+      },
+      {
+        "level": 1,
+        "moveId": "smog"
+      },
+      {
+        "level": 1,
+        "moveId": "poison-gas"
+      },
+      {
+        "level": 21,
+        "moveId": "sludge"
+      },
+      {
+        "level": 25,
+        "moveId": "smokescreen"
+      },
+      {
+        "level": 33,
+        "moveId": "haze"
+      },
+      {
+        "level": 44,
+        "moveId": "explosion"
+      },
+      {
+        "level": 51,
+        "moveId": "destiny-bond"
+      },
+      {
+        "level": 58,
+        "moveId": "memento"
+      }
+    ]
+  },
+  {
+    "speciesId": 111,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "horn-attack"
+      },
+      {
+        "level": 1,
+        "moveId": "tail-whip"
+      },
+      {
+        "level": 10,
+        "moveId": "stomp"
+      },
+      {
+        "level": 15,
+        "moveId": "fury-attack"
+      },
+      {
+        "level": 24,
+        "moveId": "scary-face"
+      },
+      {
+        "level": 29,
+        "moveId": "rock-blast"
+      },
+      {
+        "level": 38,
+        "moveId": "horn-drill"
+      },
+      {
+        "level": 43,
+        "moveId": "take-down"
+      },
+      {
+        "level": 52,
+        "moveId": "earthquake"
+      },
+      {
+        "level": 57,
+        "moveId": "megahorn"
+      }
+    ]
+  },
+  {
+    "speciesId": 112,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "stomp"
+      },
+      {
+        "level": 1,
+        "moveId": "horn-attack"
+      },
+      {
+        "level": 1,
+        "moveId": "fury-attack"
+      },
+      {
+        "level": 1,
+        "moveId": "tail-whip"
+      },
+      {
+        "level": 24,
+        "moveId": "scary-face"
+      },
+      {
+        "level": 29,
+        "moveId": "rock-blast"
+      },
+      {
+        "level": 38,
+        "moveId": "horn-drill"
+      },
+      {
+        "level": 46,
+        "moveId": "take-down"
+      },
+      {
+        "level": 58,
+        "moveId": "earthquake"
+      },
+      {
+        "level": 66,
+        "moveId": "megahorn"
+      }
+    ]
+  },
+  {
+    "speciesId": 113,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "pound"
+      },
+      {
+        "level": 1,
+        "moveId": "growl"
+      },
+      {
+        "level": 5,
+        "moveId": "tail-whip"
+      },
+      {
+        "level": 9,
+        "moveId": "refresh"
+      },
+      {
+        "level": 13,
+        "moveId": "soft-boiled"
+      },
+      {
+        "level": 17,
+        "moveId": "double-slap"
+      },
+      {
+        "level": 23,
+        "moveId": "minimize"
+      },
+      {
+        "level": 29,
+        "moveId": "sing"
+      },
+      {
+        "level": 35,
+        "moveId": "egg-bomb"
+      },
+      {
+        "level": 41,
+        "moveId": "defense-curl"
+      },
+      {
+        "level": 49,
+        "moveId": "light-screen"
+      },
+      {
+        "level": 57,
+        "moveId": "double-edge"
+      }
+    ]
+  },
+  {
+    "speciesId": 114,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "constrict"
+      },
+      {
+        "level": 1,
+        "moveId": "ingrain"
+      },
+      {
+        "level": 4,
+        "moveId": "sleep-powder"
+      },
+      {
+        "level": 10,
+        "moveId": "absorb"
+      },
+      {
+        "level": 13,
+        "moveId": "growth"
+      },
+      {
+        "level": 19,
+        "moveId": "poison-powder"
+      },
+      {
+        "level": 22,
+        "moveId": "vine-whip"
+      },
+      {
+        "level": 28,
+        "moveId": "bind"
+      },
+      {
+        "level": 31,
+        "moveId": "mega-drain"
+      },
+      {
+        "level": 37,
+        "moveId": "stun-spore"
+      },
+      {
+        "level": 40,
+        "moveId": "slam"
+      },
+      {
+        "level": 46,
+        "moveId": "tickle"
+      }
+    ]
+  },
+  {
+    "speciesId": 115,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "comet-punch"
+      },
+      {
+        "level": 1,
+        "moveId": "leer"
+      },
+      {
+        "level": 7,
+        "moveId": "bite"
+      },
+      {
+        "level": 13,
+        "moveId": "tail-whip"
+      },
+      {
+        "level": 19,
+        "moveId": "fake-out"
+      },
+      {
+        "level": 25,
+        "moveId": "mega-punch"
+      },
+      {
+        "level": 31,
+        "moveId": "rage"
+      },
+      {
+        "level": 37,
+        "moveId": "endure"
+      },
+      {
+        "level": 43,
+        "moveId": "dizzy-punch"
+      },
+      {
+        "level": 49,
+        "moveId": "reversal"
+      }
+    ]
+  },
+  {
+    "speciesId": 116,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "bubble"
+      },
+      {
+        "level": 8,
+        "moveId": "smokescreen"
+      },
+      {
+        "level": 15,
+        "moveId": "leer"
+      },
+      {
+        "level": 22,
+        "moveId": "water-gun"
+      },
+      {
+        "level": 29,
+        "moveId": "twister"
+      },
+      {
+        "level": 36,
+        "moveId": "agility"
+      },
+      {
+        "level": 43,
+        "moveId": "hydro-pump"
+      },
+      {
+        "level": 50,
+        "moveId": "dragon-dance"
+      }
+    ]
+  },
+  {
+    "speciesId": 117,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "leer"
+      },
+      {
+        "level": 1,
+        "moveId": "water-gun"
+      },
+      {
+        "level": 1,
+        "moveId": "smokescreen"
+      },
+      {
+        "level": 1,
+        "moveId": "bubble"
+      },
+      {
+        "level": 29,
+        "moveId": "twister"
+      },
+      {
+        "level": 40,
+        "moveId": "agility"
+      },
+      {
+        "level": 51,
+        "moveId": "hydro-pump"
+      },
+      {
+        "level": 62,
+        "moveId": "dragon-dance"
+      }
+    ]
+  },
+  {
+    "speciesId": 118,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "tail-whip"
+      },
+      {
+        "level": 1,
+        "moveId": "peck"
+      },
+      {
+        "level": 1,
+        "moveId": "water-sport"
+      },
+      {
+        "level": 10,
+        "moveId": "supersonic"
+      },
+      {
+        "level": 15,
+        "moveId": "horn-attack"
+      },
+      {
+        "level": 24,
+        "moveId": "flail"
+      },
+      {
+        "level": 29,
+        "moveId": "fury-attack"
+      },
+      {
+        "level": 38,
+        "moveId": "waterfall"
+      },
+      {
+        "level": 43,
+        "moveId": "horn-drill"
+      },
+      {
+        "level": 52,
+        "moveId": "agility"
+      },
+      {
+        "level": 57,
+        "moveId": "megahorn"
+      }
+    ]
+  },
+  {
+    "speciesId": 119,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "tail-whip"
+      },
+      {
+        "level": 1,
+        "moveId": "supersonic"
+      },
+      {
+        "level": 1,
+        "moveId": "peck"
+      },
+      {
+        "level": 1,
+        "moveId": "water-sport"
+      },
+      {
+        "level": 15,
+        "moveId": "horn-attack"
+      },
+      {
+        "level": 24,
+        "moveId": "flail"
+      },
+      {
+        "level": 29,
+        "moveId": "fury-attack"
+      },
+      {
+        "level": 41,
+        "moveId": "waterfall"
+      },
+      {
+        "level": 49,
+        "moveId": "horn-drill"
+      },
+      {
+        "level": 61,
+        "moveId": "agility"
+      },
+      {
+        "level": 69,
+        "moveId": "megahorn"
+      }
+    ]
+  },
+  {
+    "speciesId": 120,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "tackle"
+      },
+      {
+        "level": 1,
+        "moveId": "harden"
+      },
+      {
+        "level": 6,
+        "moveId": "water-gun"
+      },
+      {
+        "level": 10,
+        "moveId": "rapid-spin"
+      },
+      {
+        "level": 15,
+        "moveId": "recover"
+      },
+      {
+        "level": 19,
+        "moveId": "camouflage"
+      },
+      {
+        "level": 24,
+        "moveId": "swift"
+      },
+      {
+        "level": 28,
+        "moveId": "bubble-beam"
+      },
+      {
+        "level": 33,
+        "moveId": "minimize"
+      },
+      {
+        "level": 37,
+        "moveId": "light-screen"
+      },
+      {
+        "level": 42,
+        "moveId": "cosmic-power"
+      },
+      {
+        "level": 46,
+        "moveId": "hydro-pump"
+      }
+    ]
+  },
+  {
+    "speciesId": 121,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "water-gun"
+      },
+      {
+        "level": 1,
+        "moveId": "recover"
+      },
+      {
+        "level": 1,
+        "moveId": "swift"
+      },
+      {
+        "level": 1,
+        "moveId": "rapid-spin"
+      },
+      {
+        "level": 33,
+        "moveId": "confuse-ray"
+      }
+    ]
+  },
+  {
+    "speciesId": 122,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "barrier"
+      },
+      {
+        "level": 5,
+        "moveId": "confusion"
+      },
+      {
+        "level": 8,
+        "moveId": "substitute"
+      },
+      {
+        "level": 12,
+        "moveId": "meditate"
+      },
+      {
+        "level": 15,
+        "moveId": "double-slap"
+      },
+      {
+        "level": 19,
+        "moveId": "light-screen"
+      },
+      {
+        "level": 19,
+        "moveId": "reflect"
+      },
+      {
+        "level": 22,
+        "moveId": "magical-leaf"
+      },
+      {
+        "level": 26,
+        "moveId": "encore"
+      },
+      {
+        "level": 29,
+        "moveId": "psybeam"
+      },
+      {
+        "level": 33,
+        "moveId": "recycle"
+      },
+      {
+        "level": 36,
+        "moveId": "trick"
+      },
+      {
+        "level": 40,
+        "moveId": "role-play"
+      },
+      {
+        "level": 43,
+        "moveId": "psychic"
+      },
+      {
+        "level": 47,
+        "moveId": "baton-pass"
+      },
+      {
+        "level": 50,
+        "moveId": "safeguard"
+      }
+    ]
+  },
+  {
+    "speciesId": 123,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "leer"
+      },
+      {
+        "level": 1,
+        "moveId": "quick-attack"
+      },
+      {
+        "level": 6,
+        "moveId": "focus-energy"
+      },
+      {
+        "level": 11,
+        "moveId": "pursuit"
+      },
+      {
+        "level": 16,
+        "moveId": "false-swipe"
+      },
+      {
+        "level": 21,
+        "moveId": "agility"
+      },
+      {
+        "level": 26,
+        "moveId": "wing-attack"
+      },
+      {
+        "level": 31,
+        "moveId": "slash"
+      },
+      {
+        "level": 36,
+        "moveId": "swords-dance"
+      },
+      {
+        "level": 41,
+        "moveId": "double-team"
+      },
+      {
+        "level": 46,
+        "moveId": "fury-cutter"
+      }
+    ]
+  },
+  {
+    "speciesId": 124,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "pound"
+      },
+      {
+        "level": 1,
+        "moveId": "lick"
+      },
+      {
+        "level": 1,
+        "moveId": "lovely-kiss"
+      },
+      {
+        "level": 1,
+        "moveId": "powder-snow"
+      },
+      {
+        "level": 21,
+        "moveId": "double-slap"
+      },
+      {
+        "level": 25,
+        "moveId": "ice-punch"
+      },
+      {
+        "level": 35,
+        "moveId": "mean-look"
+      },
+      {
+        "level": 41,
+        "moveId": "fake-tears"
+      },
+      {
+        "level": 51,
+        "moveId": "body-slam"
+      },
+      {
+        "level": 57,
+        "moveId": "perish-song"
+      },
+      {
+        "level": 67,
+        "moveId": "blizzard"
+      }
+    ]
+  },
+  {
+    "speciesId": 125,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "thunder-punch"
+      },
+      {
+        "level": 1,
+        "moveId": "leer"
+      },
+      {
+        "level": 1,
+        "moveId": "quick-attack"
+      },
+      {
+        "level": 17,
+        "moveId": "light-screen"
+      },
+      {
+        "level": 25,
+        "moveId": "swift"
+      },
+      {
+        "level": 36,
+        "moveId": "screech"
+      },
+      {
+        "level": 47,
+        "moveId": "thunderbolt"
+      },
+      {
+        "level": 58,
+        "moveId": "thunder"
+      }
+    ]
+  },
+  {
+    "speciesId": 126,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "fire-punch"
+      },
+      {
+        "level": 1,
+        "moveId": "leer"
+      },
+      {
+        "level": 1,
+        "moveId": "ember"
+      },
+      {
+        "level": 1,
+        "moveId": "smog"
+      },
+      {
+        "level": 25,
+        "moveId": "smokescreen"
+      },
+      {
+        "level": 33,
+        "moveId": "sunny-day"
+      },
+      {
+        "level": 41,
+        "moveId": "flamethrower"
+      },
+      {
+        "level": 49,
+        "moveId": "confuse-ray"
+      },
+      {
+        "level": 57,
+        "moveId": "fire-blast"
+      }
+    ]
+  },
+  {
+    "speciesId": 127,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "vice-grip"
+      },
+      {
+        "level": 1,
+        "moveId": "focus-energy"
+      },
+      {
+        "level": 7,
+        "moveId": "bind"
+      },
+      {
+        "level": 13,
+        "moveId": "seismic-toss"
+      },
+      {
+        "level": 19,
+        "moveId": "harden"
+      },
+      {
+        "level": 25,
+        "moveId": "revenge"
+      },
+      {
+        "level": 31,
+        "moveId": "brick-break"
+      },
+      {
+        "level": 37,
+        "moveId": "guillotine"
+      },
+      {
+        "level": 43,
+        "moveId": "submission"
+      },
+      {
+        "level": 49,
+        "moveId": "swords-dance"
+      }
+    ]
+  },
+  {
+    "speciesId": 128,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "tackle"
+      },
+      {
+        "level": 1,
+        "moveId": "tail-whip"
+      },
+      {
+        "level": 4,
+        "moveId": "rage"
+      },
+      {
+        "level": 8,
+        "moveId": "horn-attack"
+      },
+      {
+        "level": 13,
+        "moveId": "scary-face"
+      },
+      {
+        "level": 19,
+        "moveId": "pursuit"
+      },
+      {
+        "level": 26,
+        "moveId": "swagger"
+      },
+      {
+        "level": 34,
+        "moveId": "rest"
+      },
+      {
+        "level": 43,
+        "moveId": "thrash"
+      },
+      {
+        "level": 53,
+        "moveId": "take-down"
+      }
+    ]
+  },
+  {
+    "speciesId": 129,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "splash"
+      },
+      {
+        "level": 15,
+        "moveId": "tackle"
+      },
+      {
+        "level": 30,
+        "moveId": "flail"
+      }
+    ]
+  },
+  {
+    "speciesId": 130,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "thrash"
+      },
+      {
+        "level": 20,
+        "moveId": "bite"
+      },
+      {
+        "level": 25,
+        "moveId": "dragon-rage"
+      },
+      {
+        "level": 30,
+        "moveId": "leer"
+      },
+      {
+        "level": 35,
+        "moveId": "twister"
+      },
+      {
+        "level": 40,
+        "moveId": "hydro-pump"
+      },
+      {
+        "level": 45,
+        "moveId": "rain-dance"
+      },
+      {
+        "level": 50,
+        "moveId": "dragon-dance"
+      },
+      {
+        "level": 55,
+        "moveId": "hyper-beam"
+      }
+    ]
+  },
+  {
+    "speciesId": 131,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "growl"
+      },
+      {
+        "level": 1,
+        "moveId": "sing"
+      },
+      {
+        "level": 1,
+        "moveId": "water-gun"
+      },
+      {
+        "level": 7,
+        "moveId": "mist"
+      },
+      {
+        "level": 13,
+        "moveId": "body-slam"
+      },
+      {
+        "level": 19,
+        "moveId": "confuse-ray"
+      },
+      {
+        "level": 25,
+        "moveId": "perish-song"
+      },
+      {
+        "level": 31,
+        "moveId": "ice-beam"
+      },
+      {
+        "level": 37,
+        "moveId": "rain-dance"
+      },
+      {
+        "level": 43,
+        "moveId": "safeguard"
+      },
+      {
+        "level": 49,
+        "moveId": "hydro-pump"
+      },
+      {
+        "level": 55,
+        "moveId": "sheer-cold"
+      }
+    ]
+  },
+  {
+    "speciesId": 132,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "transform"
+      }
+    ]
+  },
+  {
+    "speciesId": 133,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "tackle"
+      },
+      {
+        "level": 1,
+        "moveId": "tail-whip"
+      },
+      {
+        "level": 1,
+        "moveId": "helping-hand"
+      },
+      {
+        "level": 8,
+        "moveId": "sand-attack"
+      },
+      {
+        "level": 16,
+        "moveId": "growl"
+      },
+      {
+        "level": 23,
+        "moveId": "quick-attack"
+      },
+      {
+        "level": 30,
+        "moveId": "bite"
+      },
+      {
+        "level": 36,
+        "moveId": "baton-pass"
+      },
+      {
+        "level": 42,
+        "moveId": "take-down"
+      }
+    ]
+  },
+  {
+    "speciesId": 134,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "tackle"
+      },
+      {
+        "level": 1,
+        "moveId": "tail-whip"
+      },
+      {
+        "level": 1,
+        "moveId": "helping-hand"
+      },
+      {
+        "level": 8,
+        "moveId": "sand-attack"
+      },
+      {
+        "level": 16,
+        "moveId": "water-gun"
+      },
+      {
+        "level": 23,
+        "moveId": "quick-attack"
+      },
+      {
+        "level": 30,
+        "moveId": "bite"
+      },
+      {
+        "level": 36,
+        "moveId": "aurora-beam"
+      },
+      {
+        "level": 42,
+        "moveId": "haze"
+      },
+      {
+        "level": 47,
+        "moveId": "acid-armor"
+      },
+      {
+        "level": 52,
+        "moveId": "hydro-pump"
+      }
+    ]
+  },
+  {
+    "speciesId": 135,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "tackle"
+      },
+      {
+        "level": 1,
+        "moveId": "tail-whip"
+      },
+      {
+        "level": 1,
+        "moveId": "helping-hand"
+      },
+      {
+        "level": 8,
+        "moveId": "sand-attack"
+      },
+      {
+        "level": 16,
+        "moveId": "thunder-shock"
+      },
+      {
+        "level": 23,
+        "moveId": "quick-attack"
+      },
+      {
+        "level": 30,
+        "moveId": "double-kick"
+      },
+      {
+        "level": 36,
+        "moveId": "pin-missile"
+      },
+      {
+        "level": 42,
+        "moveId": "thunder-wave"
+      },
+      {
+        "level": 47,
+        "moveId": "agility"
+      },
+      {
+        "level": 52,
+        "moveId": "thunder"
+      }
+    ]
+  },
+  {
+    "speciesId": 136,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "tackle"
+      },
+      {
+        "level": 1,
+        "moveId": "tail-whip"
+      },
+      {
+        "level": 1,
+        "moveId": "helping-hand"
+      },
+      {
+        "level": 8,
+        "moveId": "sand-attack"
+      },
+      {
+        "level": 16,
+        "moveId": "ember"
+      },
+      {
+        "level": 23,
+        "moveId": "quick-attack"
+      },
+      {
+        "level": 30,
+        "moveId": "bite"
+      },
+      {
+        "level": 36,
+        "moveId": "fire-spin"
+      },
+      {
+        "level": 42,
+        "moveId": "smog"
+      },
+      {
+        "level": 47,
+        "moveId": "leer"
+      },
+      {
+        "level": 52,
+        "moveId": "flamethrower"
+      }
+    ]
+  },
+  {
+    "speciesId": 137,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "tackle"
+      },
+      {
+        "level": 1,
+        "moveId": "conversion"
+      },
+      {
+        "level": 1,
+        "moveId": "conversion-2"
+      },
+      {
+        "level": 9,
+        "moveId": "agility"
+      },
+      {
+        "level": 12,
+        "moveId": "psybeam"
+      },
+      {
+        "level": 20,
+        "moveId": "recover"
+      },
+      {
+        "level": 24,
+        "moveId": "sharpen"
+      },
+      {
+        "level": 32,
+        "moveId": "lock-on"
+      },
+      {
+        "level": 36,
+        "moveId": "tri-attack"
+      },
+      {
+        "level": 44,
+        "moveId": "recycle"
+      },
+      {
+        "level": 48,
+        "moveId": "zap-cannon"
+      }
+    ]
+  },
+  {
+    "speciesId": 138,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "withdraw"
+      },
+      {
+        "level": 1,
+        "moveId": "constrict"
+      },
+      {
+        "level": 13,
+        "moveId": "bite"
+      },
+      {
+        "level": 19,
+        "moveId": "water-gun"
+      },
+      {
+        "level": 25,
+        "moveId": "mud-shot"
+      },
+      {
+        "level": 31,
+        "moveId": "leer"
+      },
+      {
+        "level": 37,
+        "moveId": "protect"
+      },
+      {
+        "level": 43,
+        "moveId": "tickle"
+      },
+      {
+        "level": 49,
+        "moveId": "ancient-power"
+      },
+      {
+        "level": 55,
+        "moveId": "hydro-pump"
+      }
+    ]
+  },
+  {
+    "speciesId": 139,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "bite"
+      },
+      {
+        "level": 1,
+        "moveId": "water-gun"
+      },
+      {
+        "level": 1,
+        "moveId": "withdraw"
+      },
+      {
+        "level": 1,
+        "moveId": "constrict"
+      },
+      {
+        "level": 25,
+        "moveId": "mud-shot"
+      },
+      {
+        "level": 31,
+        "moveId": "leer"
+      },
+      {
+        "level": 37,
+        "moveId": "protect"
+      },
+      {
+        "level": 40,
+        "moveId": "spike-cannon"
+      },
+      {
+        "level": 46,
+        "moveId": "tickle"
+      },
+      {
+        "level": 55,
+        "moveId": "ancient-power"
+      },
+      {
+        "level": 65,
+        "moveId": "hydro-pump"
+      }
+    ]
+  },
+  {
+    "speciesId": 140,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "scratch"
+      },
+      {
+        "level": 1,
+        "moveId": "harden"
+      },
+      {
+        "level": 13,
+        "moveId": "absorb"
+      },
+      {
+        "level": 19,
+        "moveId": "leer"
+      },
+      {
+        "level": 25,
+        "moveId": "mud-shot"
+      },
+      {
+        "level": 31,
+        "moveId": "sand-attack"
+      },
+      {
+        "level": 37,
+        "moveId": "endure"
+      },
+      {
+        "level": 43,
+        "moveId": "metal-sound"
+      },
+      {
+        "level": 49,
+        "moveId": "mega-drain"
+      },
+      {
+        "level": 55,
+        "moveId": "ancient-power"
+      }
+    ]
+  },
+  {
+    "speciesId": 141,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "scratch"
+      },
+      {
+        "level": 1,
+        "moveId": "leer"
+      },
+      {
+        "level": 1,
+        "moveId": "absorb"
+      },
+      {
+        "level": 1,
+        "moveId": "harden"
+      },
+      {
+        "level": 1,
+        "moveId": "fury-cutter"
+      },
+      {
+        "level": 25,
+        "moveId": "mud-shot"
+      },
+      {
+        "level": 31,
+        "moveId": "sand-attack"
+      },
+      {
+        "level": 37,
+        "moveId": "endure"
+      },
+      {
+        "level": 40,
+        "moveId": "slash"
+      },
+      {
+        "level": 46,
+        "moveId": "metal-sound"
+      },
+      {
+        "level": 55,
+        "moveId": "mega-drain"
+      },
+      {
+        "level": 65,
+        "moveId": "ancient-power"
+      }
+    ]
+  },
+  {
+    "speciesId": 142,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "wing-attack"
+      },
+      {
+        "level": 8,
+        "moveId": "agility"
+      },
+      {
+        "level": 15,
+        "moveId": "bite"
+      },
+      {
+        "level": 22,
+        "moveId": "supersonic"
+      },
+      {
+        "level": 29,
+        "moveId": "ancient-power"
+      },
+      {
+        "level": 36,
+        "moveId": "scary-face"
+      },
+      {
+        "level": 43,
+        "moveId": "take-down"
+      },
+      {
+        "level": 50,
+        "moveId": "hyper-beam"
+      }
+    ]
+  },
+  {
+    "speciesId": 143,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "tackle"
+      },
+      {
+        "level": 5,
+        "moveId": "amnesia"
+      },
+      {
+        "level": 9,
+        "moveId": "defense-curl"
+      },
+      {
+        "level": 13,
+        "moveId": "belly-drum"
+      },
+      {
+        "level": 17,
+        "moveId": "headbutt"
+      },
+      {
+        "level": 21,
+        "moveId": "yawn"
+      },
+      {
+        "level": 25,
+        "moveId": "rest"
+      },
+      {
+        "level": 29,
+        "moveId": "snore"
+      },
+      {
+        "level": 33,
+        "moveId": "body-slam"
+      },
+      {
+        "level": 37,
+        "moveId": "sleep-talk"
+      },
+      {
+        "level": 41,
+        "moveId": "block"
+      },
+      {
+        "level": 45,
+        "moveId": "covet"
+      },
+      {
+        "level": 49,
+        "moveId": "rollout"
+      },
+      {
+        "level": 53,
+        "moveId": "hyper-beam"
+      }
+    ]
+  },
+  {
+    "speciesId": 144,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "gust"
+      },
+      {
+        "level": 1,
+        "moveId": "powder-snow"
+      },
+      {
+        "level": 13,
+        "moveId": "mist"
+      },
+      {
+        "level": 25,
+        "moveId": "agility"
+      },
+      {
+        "level": 37,
+        "moveId": "mind-reader"
+      },
+      {
+        "level": 49,
+        "moveId": "ice-beam"
+      },
+      {
+        "level": 61,
+        "moveId": "reflect"
+      },
+      {
+        "level": 73,
+        "moveId": "blizzard"
+      },
+      {
+        "level": 85,
+        "moveId": "sheer-cold"
+      }
+    ]
+  },
+  {
+    "speciesId": 145,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "peck"
+      },
+      {
+        "level": 1,
+        "moveId": "thunder-shock"
+      },
+      {
+        "level": 13,
+        "moveId": "thunder-wave"
+      },
+      {
+        "level": 25,
+        "moveId": "agility"
+      },
+      {
+        "level": 37,
+        "moveId": "detect"
+      },
+      {
+        "level": 49,
+        "moveId": "drill-peck"
+      },
+      {
+        "level": 61,
+        "moveId": "charge"
+      },
+      {
+        "level": 73,
+        "moveId": "light-screen"
+      },
+      {
+        "level": 85,
+        "moveId": "thunder"
+      }
+    ]
+  },
+  {
+    "speciesId": 146,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "wing-attack"
+      },
+      {
+        "level": 1,
+        "moveId": "ember"
+      },
+      {
+        "level": 13,
+        "moveId": "fire-spin"
+      },
+      {
+        "level": 25,
+        "moveId": "agility"
+      },
+      {
+        "level": 37,
+        "moveId": "endure"
+      },
+      {
+        "level": 49,
+        "moveId": "flamethrower"
+      },
+      {
+        "level": 61,
+        "moveId": "safeguard"
+      },
+      {
+        "level": 73,
+        "moveId": "heat-wave"
+      },
+      {
+        "level": 85,
+        "moveId": "sky-attack"
+      }
+    ]
+  },
+  {
+    "speciesId": 147,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "wrap"
+      },
+      {
+        "level": 1,
+        "moveId": "leer"
+      },
+      {
+        "level": 8,
+        "moveId": "thunder-wave"
+      },
+      {
+        "level": 15,
+        "moveId": "twister"
+      },
+      {
+        "level": 22,
+        "moveId": "dragon-rage"
+      },
+      {
+        "level": 29,
+        "moveId": "slam"
+      },
+      {
+        "level": 36,
+        "moveId": "agility"
+      },
+      {
+        "level": 43,
+        "moveId": "safeguard"
+      },
+      {
+        "level": 50,
+        "moveId": "outrage"
+      },
+      {
+        "level": 57,
+        "moveId": "hyper-beam"
+      }
+    ]
+  },
+  {
+    "speciesId": 148,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "wrap"
+      },
+      {
+        "level": 1,
+        "moveId": "leer"
+      },
+      {
+        "level": 1,
+        "moveId": "thunder-wave"
+      },
+      {
+        "level": 1,
+        "moveId": "twister"
+      },
+      {
+        "level": 22,
+        "moveId": "dragon-rage"
+      },
+      {
+        "level": 29,
+        "moveId": "slam"
+      },
+      {
+        "level": 38,
+        "moveId": "agility"
+      },
+      {
+        "level": 47,
+        "moveId": "safeguard"
+      },
+      {
+        "level": 56,
+        "moveId": "outrage"
+      },
+      {
+        "level": 65,
+        "moveId": "hyper-beam"
+      }
+    ]
+  },
+  {
+    "speciesId": 149,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "wrap"
+      },
+      {
+        "level": 1,
+        "moveId": "leer"
+      },
+      {
+        "level": 1,
+        "moveId": "thunder-wave"
+      },
+      {
+        "level": 1,
+        "moveId": "twister"
+      },
+      {
+        "level": 22,
+        "moveId": "dragon-rage"
+      },
+      {
+        "level": 29,
+        "moveId": "slam"
+      },
+      {
+        "level": 38,
+        "moveId": "agility"
+      },
+      {
+        "level": 47,
+        "moveId": "safeguard"
+      },
+      {
+        "level": 55,
+        "moveId": "wing-attack"
+      },
+      {
+        "level": 61,
+        "moveId": "outrage"
+      },
+      {
+        "level": 75,
+        "moveId": "hyper-beam"
+      }
+    ]
+  },
+  {
+    "speciesId": 150,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "disable"
+      },
+      {
+        "level": 1,
+        "moveId": "confusion"
+      },
+      {
+        "level": 11,
+        "moveId": "barrier"
+      },
+      {
+        "level": 22,
+        "moveId": "mist"
+      },
+      {
+        "level": 33,
+        "moveId": "swift"
+      },
+      {
+        "level": 44,
+        "moveId": "recover"
+      },
+      {
+        "level": 55,
+        "moveId": "safeguard"
+      },
+      {
+        "level": 66,
+        "moveId": "psychic"
+      },
+      {
+        "level": 77,
+        "moveId": "psych-up"
+      },
+      {
+        "level": 88,
+        "moveId": "future-sight"
+      },
+      {
+        "level": 99,
+        "moveId": "amnesia"
+      }
+    ]
+  },
+  {
+    "speciesId": 151,
+    "moves": [
+      {
+        "level": 1,
+        "moveId": "pound"
+      },
+      {
+        "level": 10,
+        "moveId": "transform"
+      },
+      {
+        "level": 20,
+        "moveId": "mega-punch"
+      },
+      {
+        "level": 30,
+        "moveId": "metronome"
+      },
+      {
+        "level": 40,
+        "moveId": "psychic"
+      },
+      {
+        "level": 50,
+        "moveId": "ancient-power"
+      }
+    ]
+  }
+]
